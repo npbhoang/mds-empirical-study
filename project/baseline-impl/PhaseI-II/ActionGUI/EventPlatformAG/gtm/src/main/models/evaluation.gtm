@@ -1,0 +1,936 @@
+Window EvaluationWindow {
+
+   Button TestData_B {
+        String text := ['CLEAR DATABASE and Set up Test Data']
+
+        event onClick {
+
+            foreach p in [Person.allInstances()] {
+                delete [$p$]
+            }
+
+            foreach e in [Event.allInstances()] {
+                delete [$e$]
+            }
+
+            foreach c in [Category.allInstances()] {
+                delete [$c$]
+            }
+
+            freshUser1 := new Person
+            [$freshUser1$.name]:=['fresh1']
+
+            freshUser2 := new Person
+            [$freshUser2$.name]:=['fresh2']
+
+            freshUser3 := new Person
+            [$freshUser3$.name]:=['fresh3']
+
+            freeUser1 := new Person
+            [$freeUser1$.name]:=['free1']
+            [$freeUser1$.surname]:=['free1']
+            [$freeUser1$.username]:=['free1']
+            [$freeUser1$.password]:=['free1']
+            [$freeUser1$.role]:=[Role::FREEUSER]
+
+            freeUser2 := new Person
+            [$freeUser2$.name]:=['free2']
+            [$freeUser2$.surname]:=['free2']
+            [$freeUser2$.username]:=['free2']
+            [$freeUser2$.password]:=['free2']
+            [$freeUser2$.role]:=[Role::FREEUSER]
+
+            freeUser3 := new Person
+            [$freeUser3$.name]:=['free3']
+            [$freeUser3$.surname]:=['free3']
+            [$freeUser3$.username]:=['free3']
+            [$freeUser3$.password]:=['free3']
+            [$freeUser3$.role]:=[Role::FREEUSER]
+
+            freeUser4 := new Person
+            [$freeUser4$.name]:=['free4']
+            [$freeUser4$.surname]:=['free4']
+            [$freeUser4$.username]:=['free4']
+            [$freeUser4$.password]:=['free4']
+            [$freeUser4$.role]:=[Role::FREEUSER]
+
+            person := new Person
+            [$person$.name]:=['person']
+            [$person$.surname]:=['person']
+            [$person$.username]:=['person']
+            [$person$.password]:=['person']
+            [$person$.role]:=[Role::PREMIUMUSER]
+
+            category := new Category
+            [$category$.name] := ['category']
+
+            public := new Event
+            [$person$.events]+=[$public$]
+            [$person$.manages]+=[$public$]
+            [$person$.attends]+=[$public$]
+            [$public$.private] := [false]
+            [$public$.title] := ['public']
+            [$public$.description] := ['public']
+            [$public$.categories] += [$category$]
+
+            private := new Event
+            [$person$.events]+=[$private$]
+            [$person$.manages]+=[$private$]
+            [$person$.attends]+=[$private$]
+            [$private$.private] := [true]
+            [$private$.title] := ['private']
+            [$private$.description] := ['private']
+            [$private$.categories] += [$category$]
+
+
+            visitor := new Person
+            [$visitor$.name]:=['']
+            [$visitor$.surname]:=['']
+            [$visitor$.username]:=['']
+            [$visitor$.password]:=['']
+            [$visitor$.role]:=[Role::VISITOR]
+ 
+
+            testFreeUser := new Person
+            [$testFreeUser$.name]:=['Free']
+            [$testFreeUser$.surname]:=['F']
+            [$testFreeUser$.username]:=['free']
+            [$testFreeUser$.password]:=['fr33']
+            [$testFreeUser$.role]:=[Role::FREEUSER]
+
+            otherFreeUser := new Person
+            [$otherFreeUser$.name]:=['Alice']
+            [$otherFreeUser$.surname]:=['A']
+            [$otherFreeUser$.username]:=['alice']
+            [$otherFreeUser$.password]:=['4l1c3']
+            [$otherFreeUser$.role]:=[Role::FREEUSER]
+
+
+            testPremiumUser := new Person
+            [$testPremiumUser$.name]:=['Premium']
+            [$testPremiumUser$.surname]:=['P']
+            [$testPremiumUser$.username]:=['premium']
+            [$testPremiumUser$.password]:=['pr3m1um']
+            [$testPremiumUser$.role]:=[Role::PREMIUMUSER]
+
+            testPremiumUser2 := new Person
+            [$testPremiumUser2$.name]:=['Premium2']
+            [$testPremiumUser2$.surname]:=['P2']
+            [$testPremiumUser2$.username]:=['premium2']
+            [$testPremiumUser2$.password]:=['pr3m1um2']
+            [$testPremiumUser2$.role]:=[Role::PREMIUMUSER]            
+
+            testModerator := new Person
+            [$testModerator$.name]:=['Moderator']
+            [$testModerator$.surname]:=['M']
+            [$testModerator$.username]:=['moderator']
+            [$testModerator$.password]:=['m0d3r4t0r']
+            [$testModerator$.role]:=[Role::MODERATOR]
+
+
+            testOtherModerator := new Person
+            [$testOtherModerator$.name]:=['Moderator2']
+            [$testOtherModerator$.surname]:=['M2']
+            [$testOtherModerator$.username]:=['moderator2']
+            [$testOtherModerator$.password]:=['m0d3r4t0r']
+            [$testOtherModerator$.role]:=[Role::MODERATOR]
+
+
+            testAdmin := new Person
+            [$testAdmin$.name]:=['Admin']
+            [$testAdmin$.surname]:=['A']
+            [$testAdmin$.username]:=['admin']
+            [$testAdmin$.password]:=['4dm1n']
+            [$testAdmin$.role]:=[Role::ADMIN]   
+
+            testCategoryOne := new Category
+            [$testCategoryOne$.name] := ['Category1']
+            [$testCategoryOne$.moderators] += [$testModerator$]
+            [$testCategoryOne$.subscribers] += [$testPremiumUser$]
+
+            testCategoryTwo := new Category
+            [$testCategoryTwo$.name] := ['Category2']
+            [$testCategoryTwo$.moderators] += [$testOtherModerator$]
+
+            testCategoryThree := new Category
+            [$testCategoryThree$.name] := ['Category3']
+            [$testCategoryThree$.moderators] += [$testModerator$]  
+
+
+            freeUserEvent := new Event
+            [$testFreeUser$.events]+=[$freeUserEvent$]
+            [$testFreeUser$.manages]+=[$freeUserEvent$]
+            [$testFreeUser$.attends]+=[$freeUserEvent$]
+            [$freeUserEvent$.private] := [false]
+            [$freeUserEvent$.title] := ['Event1']
+            [$freeUserEvent$.description] := ['Desc']
+            [$freeUserEvent$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.attends]+=[$freeUserEvent$]
+
+
+            freeUserEvent2 := new Event
+            [$testFreeUser$.events]+=[$freeUserEvent2$]
+            [$testFreeUser$.manages]+=[$freeUserEvent2$]
+            [$testFreeUser$.attends]+=[$freeUserEvent2$]
+            [$freeUserEvent2$.private] := [false]
+            [$freeUserEvent2$.title] := ['Event2']
+            [$freeUserEvent2$.description] := ['Desc']
+            [$freeUserEvent2$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.manages]+=[$freeUserEvent2$]      
+
+
+            freeUserEvent3 := new Event
+            [$testFreeUser$.events]+=[$freeUserEvent3$]
+            [$testFreeUser$.manages]+=[$freeUserEvent3$]
+            [$testFreeUser$.attends]+=[$freeUserEvent3$]
+            [$freeUserEvent3$.private] := [false]
+            [$freeUserEvent3$.title] := ['Event3']
+            [$freeUserEvent3$.description] := ['Desc']
+            [$freeUserEvent3$.categories] += [$testCategoryOne$]
+
+
+            [$freeUserEvent3$.requesters]+=[$otherFreeUser$]     
+
+
+            [$freeUserEvent3$.requesters]+=[$testModerator$]
+
+
+            [$freeUserEvent3$.requesters]+=[$testAdmin$]                                
+
+
+    
+            freeUserEvent4 := new Event
+            [$testFreeUser$.events]+=[$freeUserEvent4$]
+            [$testFreeUser$.manages]+=[$freeUserEvent4$]
+            [$testFreeUser$.attends]+=[$freeUserEvent4$]
+            [$freeUserEvent4$.private] := [false]
+            [$freeUserEvent4$.title] := ['Event4']
+            [$freeUserEvent4$.description] := ['Desc']
+            [$freeUserEvent4$.categories] += [$testCategoryOne$]
+
+
+            otherFreeUserEvent := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent$]
+            [$otherFreeUserEvent$.private] := [false]
+            [$otherFreeUserEvent$.title] := ['Event1 other']
+            [$otherFreeUserEvent$.description] := ['Desc']
+            [$otherFreeUserEvent$.categories] += [$testCategoryOne$]
+
+
+            [$testFreeUser$.attends]+=[$otherFreeUserEvent$]
+
+
+
+            otherFreeUserEvent2 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent2$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent2$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent2$]
+            [$otherFreeUserEvent2$.private] := [false]
+            [$otherFreeUserEvent2$.title] := ['Event2 other']
+            [$otherFreeUserEvent2$.description] := ['Desc']
+            [$otherFreeUserEvent2$.categories] += [$testCategoryOne$]
+
+            otherFreeUserEvent3 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent3$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent3$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent3$]
+            [$otherFreeUserEvent3$.private] := [false]
+            [$otherFreeUserEvent3$.title] := ['Event3 other']
+            [$otherFreeUserEvent3$.description] := ['Desc']
+            [$otherFreeUserEvent3$.categories] += [$testCategoryOne$]
+
+
+            [$testFreeUser$.manages]+=[$otherFreeUserEvent3$]   
+            
+
+            [$testPremiumUser$.manages]+=[$otherFreeUserEvent3$]                
+
+
+            [$testModerator$.requests] += [$otherFreeUserEvent3$]   
+
+
+            [$testPremiumUser2$.requests] += [$otherFreeUserEvent3$]              
+
+
+            otherFreeUserEvent4 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent4$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent4$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent4$]
+            [$otherFreeUserEvent4$.private] := [false]
+            [$otherFreeUserEvent4$.title] := ['Event4 other']
+            [$otherFreeUserEvent4$.description] := ['Desc']
+            [$otherFreeUserEvent4$.categories] += [$testCategoryOne$]
+
+
+            [$testFreeUser$.requests] += [$otherFreeUserEvent4$]   
+
+
+            [$testPremiumUser$.manages]+=[$otherFreeUserEvent4$]   
+
+            [$testModerator$.manages]+=[$otherFreeUserEvent4$]  
+
+            [$testAdmin$.manages]+=[$otherFreeUserEvent4$]                        
+
+
+            [$testPremiumUser2$.attends] += [$otherFreeUserEvent4$]
+
+
+            otherFreeUserEvent5 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent5$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent5$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent5$]
+            [$otherFreeUserEvent5$.private] := [false]
+            [$otherFreeUserEvent5$.title] := ['Event5 other']
+            [$otherFreeUserEvent5$.description] := ['Desc']
+            [$otherFreeUserEvent5$.categories] += [$testCategoryOne$]
+
+
+            [$testPremiumUser$.requests] += [$otherFreeUserEvent5$]      
+
+
+            [$testFreeUser$.manages]+=[$otherFreeUserEvent5$]  
+
+            [$testModerator$.manages]+=[$otherFreeUserEvent5$]    
+
+            [$testAdmin$.manages]+=[$otherFreeUserEvent5$]    
+
+
+            otherFreeUserEvent6 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent6$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent6$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent6$]
+            [$otherFreeUserEvent6$.private] := [false]
+            [$otherFreeUserEvent6$.title] := ['Event6 other']
+            [$otherFreeUserEvent6$.description] := ['Desc']
+            [$otherFreeUserEvent6$.categories] += [$testCategoryOne$]
+
+
+            [$testFreeUser$.attends]+=[$otherFreeUserEvent6$]        
+
+
+            [$testPremiumUser$.attends]+=[$otherFreeUserEvent6$]    
+
+
+            [$testModerator$.attends]+=[$otherFreeUserEvent6$]     
+
+
+            [$testAdmin$.attends]+=[$otherFreeUserEvent6$]                             
+
+
+            otherFreeUserEvent7 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent7$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent7$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent7$]
+            [$otherFreeUserEvent7$.private] := [false]
+            [$otherFreeUserEvent7$.title] := ['Event7 other']
+            [$otherFreeUserEvent7$.description] := ['Desc']
+            [$otherFreeUserEvent7$.categories] += [$testCategoryOne$]
+
+
+            [$testPremiumUser$.attends] += [$otherFreeUserEvent7$]      
+
+
+            [$testFreeUser$.manages]+=[$otherFreeUserEvent7$]      
+
+
+
+            otherFreeUserEvent8 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent8$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent8$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent8$]
+            [$otherFreeUserEvent8$.private] := [false]
+            [$otherFreeUserEvent8$.title] := ['Event8 other']
+            [$otherFreeUserEvent8$.description] := ['Desc']
+            [$otherFreeUserEvent8$.categories] += [$testCategoryOne$]
+
+
+            [$testPremiumUser$.attends] += [$otherFreeUserEvent8$]   
+
+
+
+            otherFreeUserEvent9 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent9$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent9$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent9$]
+            [$otherFreeUserEvent9$.private] := [false]
+            [$otherFreeUserEvent9$.title] := ['Event9 other']
+            [$otherFreeUserEvent9$.description] := ['Desc']
+            [$otherFreeUserEvent9$.categories] += [$testCategoryOne$]
+
+
+            [$testPremiumUser$.requests] += [$otherFreeUserEvent9$]  
+
+
+            [$testModerator$.requests] += [$otherFreeUserEvent9$] 
+
+
+            [$testPremiumUser2$.requests] += [$otherFreeUserEvent9$]       
+
+
+            [$testAdmin$.requests] += [$otherFreeUserEvent9$]  
+
+
+
+            otherFreeUserEvent10 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent10$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent10$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent10$]
+            [$otherFreeUserEvent10$.private] := [false]
+            [$otherFreeUserEvent10$.title] := ['Event10 other']
+            [$otherFreeUserEvent10$.description] := ['Desc']
+            [$otherFreeUserEvent10$.categories] += [$testCategoryOne$]
+
+
+            [$testFreeUser$.requests] += [$otherFreeUserEvent10$]    
+
+
+
+            otherFreeUserEvent11 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent11$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent11$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent11$]
+            [$otherFreeUserEvent11$.private] := [false]
+            [$otherFreeUserEvent11$.title] := ['Event11 other']
+            [$otherFreeUserEvent11$.description] := ['Desc']
+            [$otherFreeUserEvent11$.categories] += [$testCategoryTwo$]
+
+
+
+            otherFreeUserEvent12 := new Event
+            [$otherFreeUser$.events]+=[$otherFreeUserEvent12$]
+            [$otherFreeUser$.manages]+=[$otherFreeUserEvent12$]
+            [$otherFreeUser$.attends]+=[$otherFreeUserEvent12$]
+            [$otherFreeUserEvent12$.private] := [false]
+            [$otherFreeUserEvent12$.title] := ['Event12 other']
+            [$otherFreeUserEvent12$.description] := ['Desc']
+            [$otherFreeUserEvent12$.categories] += [$testCategoryOne$]
+
+            [$testModerator$.manages]+=[$otherFreeUserEvent12$]
+
+            [$testAdmin$.manages]+=[$otherFreeUserEvent12$]            
+
+
+
+            premiumPrivateEvent := new Event
+            [$testPremiumUser$.events]+=[$premiumPrivateEvent$]
+            [$testPremiumUser$.manages]+=[$premiumPrivateEvent$]
+            [$testPremiumUser$.attends]+=[$premiumPrivateEvent$]
+            [$premiumPrivateEvent$.title] := ['Event1 premium private']
+            [$premiumPrivateEvent$.private] := [true]
+            [$premiumPrivateEvent$.description] := ['Desc']
+            [$premiumPrivateEvent$.categories] += [$testCategoryOne$]
+
+
+
+
+            premiumPublicEvent := new Event
+            [$testPremiumUser$.events]+=[$premiumPublicEvent$]
+            [$testPremiumUser$.manages]+=[$premiumPublicEvent$]
+            [$testPremiumUser$.attends]+=[$premiumPublicEvent$]
+            [$premiumPublicEvent$.title] := ['Event1 premium public']
+            [$premiumPublicEvent$.private] := [false]
+            [$premiumPublicEvent$.description] := ['Desc']
+            [$premiumPublicEvent$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.attends]+=[$premiumPublicEvent$]
+
+
+
+            premiumPublicEvent2 := new Event
+            [$testPremiumUser$.events]+=[$premiumPublicEvent2$]
+            [$testPremiumUser$.manages]+=[$premiumPublicEvent2$]
+            [$testPremiumUser$.attends]+=[$premiumPublicEvent2$]
+            [$premiumPublicEvent2$.title] := ['Event2 premium public']
+            [$premiumPublicEvent2$.private] := [false]
+            [$premiumPublicEvent2$.description] := ['Desc']
+            [$premiumPublicEvent2$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.requests]+=[$premiumPublicEvent2$]
+
+
+            [$testModerator$.requests]+=[$premiumPublicEvent2$]            
+
+
+            premiumPrivateEvent2 := new Event
+            [$testPremiumUser$.events]+=[$premiumPrivateEvent2$]
+            [$testPremiumUser$.manages]+=[$premiumPrivateEvent2$]
+            [$testPremiumUser$.attends]+=[$premiumPrivateEvent2$]
+            [$premiumPrivateEvent2$.title] := ['Event2 premium private']
+            [$premiumPrivateEvent2$.private] := [true]
+            [$premiumPrivateEvent2$.description] := ['Desc']
+            [$premiumPrivateEvent2$.categories] += [$testCategoryOne$]
+
+
+            [$testFreeUser$.attends]+=[$premiumPrivateEvent2$]      
+
+
+
+            premiumPrivateEvent3 := new Event
+            [$testPremiumUser$.events]+=[$premiumPrivateEvent3$]
+            [$testPremiumUser$.manages]+=[$premiumPrivateEvent3$]
+            [$testPremiumUser$.attends]+=[$premiumPrivateEvent3$]
+            [$premiumPrivateEvent3$.title] := ['Event3 premium private']
+            [$premiumPrivateEvent3$.private] := [true]
+            [$premiumPrivateEvent3$.description] := ['Desc']
+            [$premiumPrivateEvent3$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.manages]+=[$premiumPrivateEvent3$]
+
+
+
+            premiumPrivateEventOther := new Event
+            [$testPremiumUser2$.events]+=[$premiumPrivateEventOther$]
+            [$testPremiumUser2$.manages]+=[$premiumPrivateEventOther$]
+            [$testPremiumUser2$.attends]+=[$premiumPrivateEventOther$]
+            [$premiumPrivateEventOther$.title] := ['Event1 premium private other']
+            [$premiumPrivateEventOther$.private] := [true]
+            [$premiumPrivateEventOther$.description] := ['Desc']
+            [$premiumPrivateEventOther$.categories] += [$testCategoryOne$] 
+
+
+            premiumPrivateEventOther2 := new Event
+            [$testPremiumUser2$.events]+=[$premiumPrivateEventOther2$]
+            [$testPremiumUser2$.manages]+=[$premiumPrivateEventOther2$]
+            [$testPremiumUser2$.attends]+=[$premiumPrivateEventOther2$]
+            [$premiumPrivateEventOther2$.title] := ['Event2 premium private other']
+            [$premiumPrivateEventOther2$.private] := [true]
+            [$premiumPrivateEventOther2$.description] := ['Desc']
+            [$premiumPrivateEventOther2$.categories] += [$testCategoryOne$]   
+
+            [$testPremiumUser$.attends]+=[$premiumPrivateEventOther2$]
+
+            [$testModerator$.attends]+=[$premiumPrivateEventOther2$]    
+
+            [$testAdmin$.attends]+=[$premiumPrivateEventOther2$]                       
+
+
+            premiumPrivateEventOther3 := new Event
+            [$testPremiumUser2$.events]+=[$premiumPrivateEventOther3$]
+            [$testPremiumUser2$.manages]+=[$premiumPrivateEventOther3$]
+            [$testPremiumUser2$.attends]+=[$premiumPrivateEventOther3$]
+            [$premiumPrivateEventOther3$.title] := ['Event3 premium private other']
+            [$premiumPrivateEventOther3$.private] := [true]
+            [$premiumPrivateEventOther3$.description] := ['Desc']
+            [$premiumPrivateEventOther3$.categories] += [$testCategoryOne$]   
+
+
+
+
+
+
+            moderatorPublicEvent := new Event
+            [$testModerator$.events]+=[$moderatorPublicEvent$]
+            [$testModerator$.manages]+=[$moderatorPublicEvent$]
+            [$testModerator$.attends]+=[$moderatorPublicEvent$]
+            [$moderatorPublicEvent$.title] := ['Event1 moderator public']
+            [$moderatorPublicEvent$.private] := [false]
+            [$moderatorPublicEvent$.description] := ['Desc']
+            [$moderatorPublicEvent$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.attends]+=[$moderatorPublicEvent$]
+
+
+            moderatorPublicEvent2 := new Event
+            [$testModerator$.events]+=[$moderatorPublicEvent2$]
+            [$testModerator$.manages]+=[$moderatorPublicEvent2$]
+            [$testModerator$.attends]+=[$moderatorPublicEvent2$]
+            [$moderatorPublicEvent2$.title] := ['Event2 moderator public']
+            [$moderatorPublicEvent2$.private] := [false]
+            [$moderatorPublicEvent2$.description] := ['Desc']
+            [$moderatorPublicEvent2$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.requests]+=[$moderatorPublicEvent2$]            
+
+
+            moderatorPrivateEvent3 := new Event
+            [$testModerator$.events]+=[$moderatorPrivateEvent3$]
+            [$testModerator$.manages]+=[$moderatorPrivateEvent3$]
+            [$testModerator$.attends]+=[$moderatorPrivateEvent3$]
+            [$moderatorPrivateEvent3$.title] := ['Event3 moderator private']
+            [$moderatorPrivateEvent3$.private] := [true]
+            [$moderatorPrivateEvent3$.description] := ['Desc']
+            [$moderatorPrivateEvent3$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.manages]+=[$moderatorPrivateEvent3$]
+            
+
+            adminPublicEvent := new Event
+            [$testAdmin$.events]+=[$adminPublicEvent$]
+            [$testAdmin$.manages]+=[$adminPublicEvent$]
+            [$testAdmin$.attends]+=[$adminPublicEvent$]
+            [$adminPublicEvent$.title] := ['Event1 admin public']
+            [$adminPublicEvent$.private] := [false]
+            [$adminPublicEvent$.description] := ['Desc']
+            [$adminPublicEvent$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.attends]+=[$adminPublicEvent$]   
+
+
+            adminPublicEvent2 := new Event
+            [$testAdmin$.events]+=[$adminPublicEvent2$]
+            [$testAdmin$.manages]+=[$adminPublicEvent2$]
+            [$testAdmin$.attends]+=[$adminPublicEvent2$]
+            [$adminPublicEvent2$.title] := ['Event2 admin public']
+            [$adminPublicEvent2$.private] := [false]
+            [$adminPublicEvent2$.description] := ['Desc']
+            [$adminPublicEvent2$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.requests]+=[$adminPublicEvent2$]                
+
+            adminPrivateEvent3 := new Event
+            [$testAdmin$.events]+=[$adminPrivateEvent3$]
+            [$testAdmin$.manages]+=[$adminPrivateEvent3$]
+            [$testAdmin$.attends]+=[$adminPrivateEvent3$]
+            [$adminPrivateEvent3$.title] := ['Event3 admin private']
+            [$adminPrivateEvent3$.private] := [true]
+            [$adminPrivateEvent3$.description] := ['Desc']
+            [$adminPrivateEvent3$.categories] += [$testCategoryOne$]
+
+
+            [$otherFreeUser$.manages]+=[$adminPrivateEvent3$]                                  
+            
+            open EvaluationWindow(role:[Role::SYSTEM])
+        }
+    }
+
+    Button AuthUser_B {
+        String text := ['Auth User Test Cases']
+
+        event onClick {
+            open EvaluationAuthUserWindow(
+                role:[Role::AUTH],
+                freeUser1:[Person.allInstances()->any(p | p.name='free1')],
+                freeUser2:[Person.allInstances()->any(p | p.name='free2')],
+                freeUser3:[Person.allInstances()->any(p | p.name='free3')],
+                freeUser4:[Person.allInstances()->any(p | p.name='free4')],
+                freshUser1:[Person.allInstances()->any(p | p.name='fresh1')],
+                freshUser2:[Person.allInstances()->any(p | p.name='fresh2')],
+                freshUser3:[Person.allInstances()->any(p | p.name='fresh3')],
+
+                person:[Person.allInstances()->any(p | p.username='person')],
+                public:[Event.allInstances()->any(e | e.title='public')],
+                private:[Event.allInstances()->any(e | e.title='private')],
+                category:[Category.allInstances()->any(c | c.name='category')],
+
+                testCategoryOne:[Category.allInstances()->any(c | c.name='Category1')],
+                testCategoryTwo:[Category.allInstances()->any(c | c.name='Category2')],
+                testCategoryThree:[Category.allInstances()->any(c | c.name='Category3')],
+
+                moderator:[Person.allInstances()->any(p | p.username='moderator')],
+                otherUser:[Person.allInstances()->any(p | p.username='alice')],
+                premium:[Person.allInstances()->any(p | p.username='premium')],  
+                otherModerator:[Person.allInstances()->any(p | p.username='moderator2')],              
+
+                othersEvent:[Event.allInstances()->any(e | e.title='Event1 other')],
+                othersEvent2:[Event.allInstances()->any(e | e.title='Event2 other')],
+                othersEvent3:[Event.allInstances()->any(e | e.title='Event3 other')],
+                othersEvent4:[Event.allInstances()->any(e | e.title='Event4 other')],     
+                othersEvent5:[Event.allInstances()->any(e | e.title='Event5 other')],                 
+                othersEvent6:[Event.allInstances()->any(e | e.title='Event6 other')], 
+                othersEvent7:[Event.allInstances()->any(e | e.title='Event7 other')],      
+                othersEvent8:[Event.allInstances()->any(e | e.title='Event8 other')],               
+                othersEvent9:[Event.allInstances()->any(e | e.title='Event9 other')],     
+                othersEvent10:[Event.allInstances()->any(e | e.title='Event10 other')],       
+                othersEvent11:[Event.allInstances()->any(e | e.title='Event11 other')],  
+                othersEvent12:[Event.allInstances()->any(e | e.title='Event12 other')],                                                             
+                privateEvent:[Event.allInstances()->any(e | e.title='Event1 premium private')],
+                privateEvent2:[Event.allInstances()->any(e | e.title='Event2 premium private')],
+                privateEvent3:[Event.allInstances()->any(e | e.title='Event3 premium private')]
+            )
+        }
+    }
+
+
+    Button VisitorUser_B {
+        String text := ['Visitor User Test Cases']
+
+        event onClick {
+            open EvaluationVisitorUserWindow(
+                caller:[Person.allInstances()->any(p | p.role=Role::VISITOR)],
+                role:[Role::VISITOR],
+                freeUser1:[Person.allInstances()->any(p | p.name='free1')],
+                freeUser2:[Person.allInstances()->any(p | p.name='free2')],
+                freeUser3:[Person.allInstances()->any(p | p.name='free3')],
+                freeUser4:[Person.allInstances()->any(p | p.name='free4')],
+                freshUser1:[Person.allInstances()->any(p | p.name='fresh1')],
+                freshUser2:[Person.allInstances()->any(p | p.name='fresh2')],
+                freshUser3:[Person.allInstances()->any(p | p.name='fresh3')],
+
+                person:[Person.allInstances()->any(p | p.username='person')],
+                public:[Event.allInstances()->any(e | e.title='public')],
+                private:[Event.allInstances()->any(e | e.title='private')],
+                category:[Category.allInstances()->any(c | c.name='category')],
+
+                testCategoryOne:[Category.allInstances()->any(c | c.name='Category1')],
+                testCategoryTwo:[Category.allInstances()->any(c | c.name='Category2')],
+                testCategoryThree:[Category.allInstances()->any(c | c.name='Category3')],
+
+                moderator:[Person.allInstances()->any(p | p.username='moderator')],
+                otherUser:[Person.allInstances()->any(p | p.username='alice')],
+                premium:[Person.allInstances()->any(p | p.username='premium')],  
+                otherModerator:[Person.allInstances()->any(p | p.username='moderator2')],              
+
+                othersEvent:[Event.allInstances()->any(e | e.title='Event1 other')],
+                othersEvent2:[Event.allInstances()->any(e | e.title='Event2 other')],
+                othersEvent3:[Event.allInstances()->any(e | e.title='Event3 other')],
+                othersEvent4:[Event.allInstances()->any(e | e.title='Event4 other')],     
+                othersEvent5:[Event.allInstances()->any(e | e.title='Event5 other')],                 
+                othersEvent6:[Event.allInstances()->any(e | e.title='Event6 other')], 
+                othersEvent7:[Event.allInstances()->any(e | e.title='Event7 other')],      
+                othersEvent8:[Event.allInstances()->any(e | e.title='Event8 other')],               
+                othersEvent9:[Event.allInstances()->any(e | e.title='Event9 other')],     
+                othersEvent10:[Event.allInstances()->any(e | e.title='Event10 other')],       
+                othersEvent11:[Event.allInstances()->any(e | e.title='Event11 other')],  
+                othersEvent12:[Event.allInstances()->any(e | e.title='Event12 other')],                                                             
+                privateEvent:[Event.allInstances()->any(e | e.title='Event1 premium private')],
+                privateEvent2:[Event.allInstances()->any(e | e.title='Event2 premium private')],
+                privateEvent3:[Event.allInstances()->any(e | e.title='Event3 premium private')]
+
+            )
+        }
+    }
+
+
+
+    Button FreeUser_B {
+        String text := ['Free User Test Cases']
+        Person testFreeUser := [Person.allInstances()->any(p | p.username='free')]
+
+        event onClick {
+            open EvaluationFreeUserWindow(
+                caller:[$testFreeUser$],
+                role:[Role::FREEUSER],
+                freeUser1:[Person.allInstances()->any(p | p.name='free1')],
+                freeUser2:[Person.allInstances()->any(p | p.name='free2')],
+                freeUser3:[Person.allInstances()->any(p | p.name='free3')],
+                freeUser4:[Person.allInstances()->any(p | p.name='free4')],
+                freshUser1:[Person.allInstances()->any(p | p.name='fresh1')],
+                freshUser2:[Person.allInstances()->any(p | p.name='fresh2')],
+                freshUser3:[Person.allInstances()->any(p | p.name='fresh3')],
+
+                person:[Person.allInstances()->any(p | p.username='person')],
+                public:[Event.allInstances()->any(e | e.title='public')],
+                private:[Event.allInstances()->any(e | e.title='private')],
+                category:[Category.allInstances()->any(c | c.name='category')],
+
+                testCategoryOne:[Category.allInstances()->any(c | c.name='Category1')],
+                testCategoryTwo:[Category.allInstances()->any(c | c.name='Category2')],
+                testCategoryThree:[Category.allInstances()->any(c | c.name='Category3')],
+
+                moderator:[Person.allInstances()->any(p | p.username='moderator')],
+                otherUser:[Person.allInstances()->any(p | p.username='alice')],
+                premium:[Person.allInstances()->any(p | p.username='premium')],  
+                otherModerator:[Person.allInstances()->any(p | p.username='moderator2')],              
+
+                ownEvent:[Event.allInstances()->any(e | e.title='Event1')],
+                ownEvent2:[Event.allInstances()->any(e | e.title='Event2')],
+                ownEvent3:[Event.allInstances()->any(e | e.title='Event3')],
+                ownEvent4:[Event.allInstances()->any(e | e.title='Event4')],
+                othersEvent:[Event.allInstances()->any(e | e.title='Event1 other')],
+                othersEvent2:[Event.allInstances()->any(e | e.title='Event2 other')],
+                othersEvent3:[Event.allInstances()->any(e | e.title='Event3 other')],
+                othersEvent4:[Event.allInstances()->any(e | e.title='Event4 other')],     
+                othersEvent5:[Event.allInstances()->any(e | e.title='Event5 other')],                 
+                othersEvent6:[Event.allInstances()->any(e | e.title='Event6 other')], 
+                othersEvent7:[Event.allInstances()->any(e | e.title='Event7 other')],      
+                othersEvent8:[Event.allInstances()->any(e | e.title='Event8 other')],               
+                othersEvent9:[Event.allInstances()->any(e | e.title='Event9 other')],     
+                othersEvent10:[Event.allInstances()->any(e | e.title='Event10 other')],       
+                othersEvent11:[Event.allInstances()->any(e | e.title='Event11 other')],  
+                othersEvent12:[Event.allInstances()->any(e | e.title='Event12 other')],                                                             
+                privateEvent:[Event.allInstances()->any(e | e.title='Event1 premium private')],
+                privateEvent2:[Event.allInstances()->any(e | e.title='Event2 premium private')],
+                privateEvent3:[Event.allInstances()->any(e | e.title='Event3 premium private')]
+            )
+        }
+    }
+
+    Button PremiumUser_B {
+        String text := ['Premium User Test Cases']
+        Person testPremiumUser := [Person.allInstances()->any(p | p.username='premium')]
+
+        event onClick {
+            open EvaluationPremiumUserWindow(
+                caller:[$testPremiumUser$],
+                role:[Role::PREMIUMUSER],
+                freeUser1:[Person.allInstances()->any(p | p.name='free1')],
+                freeUser2:[Person.allInstances()->any(p | p.name='free2')],
+                freeUser3:[Person.allInstances()->any(p | p.name='free3')],
+                freeUser4:[Person.allInstances()->any(p | p.name='free4')],
+                freshUser1:[Person.allInstances()->any(p | p.name='fresh1')],
+                freshUser2:[Person.allInstances()->any(p | p.name='fresh2')],
+                freshUser3:[Person.allInstances()->any(p | p.name='fresh3')],
+
+                person:[Person.allInstances()->any(p | p.username='person')],
+                public:[Event.allInstances()->any(e | e.title='public')],
+                private:[Event.allInstances()->any(e | e.title='private')],
+                category:[Category.allInstances()->any(c | c.name='category')],
+
+                testCategoryOne:[Category.allInstances()->any(c | c.name='Category1')],
+                testCategoryTwo:[Category.allInstances()->any(c | c.name='Category2')],
+                testCategoryThree:[Category.allInstances()->any(c | c.name='Category3')],
+
+                moderator:[Person.allInstances()->any(p | p.username='moderator')], 
+                freeUser:[Person.allInstances()->any(p | p.username='free')],
+                otherUser:[Person.allInstances()->any(p | p.username='alice')],
+                otherPremium:[Person.allInstances()->any(p | p.username='premium2')],  
+                otherModerator:[Person.allInstances()->any(p | p.username='moderator2')],
+              
+
+                ownEventPublic:[Event.allInstances()->any(e | e.title='Event1 premium public')],
+                ownEventPublic2:[Event.allInstances()->any(e | e.title='Event2 premium public')],
+                ownEventPrivate:[Event.allInstances()->any(e | e.title='Event1 premium private')],
+                ownEventPrivate2:[Event.allInstances()->any(e | e.title='Event2 premium private')],
+                ownEventPrivate3:[Event.allInstances()->any(e | e.title='Event3 premium private')],
+                
+                othersEvent:[Event.allInstances()->any(e | e.title='Event1 other')],
+                othersEvent2:[Event.allInstances()->any(e | e.title='Event2 other')],
+                othersEvent3:[Event.allInstances()->any(e | e.title='Event3 other')],
+                othersEvent4:[Event.allInstances()->any(e | e.title='Event4 other')],
+                othersEvent5:[Event.allInstances()->any(e | e.title='Event5 other')],                 
+                othersEvent6:[Event.allInstances()->any(e | e.title='Event6 other')],             
+                othersEvent9:[Event.allInstances()->any(e | e.title='Event9 other')],                 
+                othersEvent10:[Event.allInstances()->any(e | e.title='Event10 other')],     
+                othersEvent11:[Event.allInstances()->any(e | e.title='Event11 other')],
+                othersEvent12:[Event.allInstances()->any(e | e.title='Event12 other')],
+                 
+                privateEventOther:[Event.allInstances()->any(e | e.title='Event1 premium private other')],
+                privateEventOther2:[Event.allInstances()->any(e | e.title='Event2 premium private other')],
+                privateEventOther3:[Event.allInstances()->any(e | e.title='Event3 premium private other')]
+            )
+        }
+    }
+
+    Button ModeratorUser_B {
+        String text := ['Moderator User Test Cases']
+        Person testModeratorUser := [Person.allInstances()->any(p | p.username='moderator')]
+
+        event onClick {
+            open EvaluationModeratorUserWindow(
+                caller:[$testModeratorUser$],
+                role:[Role::MODERATOR],
+
+                freeUser1:[Person.allInstances()->any(p | p.name='free1')],
+                freeUser2:[Person.allInstances()->any(p | p.name='free2')],
+                freeUser3:[Person.allInstances()->any(p | p.name='free3')],
+                freeUser4:[Person.allInstances()->any(p | p.name='free4')],
+                freshUser1:[Person.allInstances()->any(p | p.name='fresh1')],
+                freshUser2:[Person.allInstances()->any(p | p.name='fresh2')],
+                freshUser3:[Person.allInstances()->any(p | p.name='fresh3')],
+
+                person:[Person.allInstances()->any(p | p.username='person')],
+                public:[Event.allInstances()->any(e | e.title='public')],
+                private:[Event.allInstances()->any(e | e.title='private')],
+                category:[Category.allInstances()->any(c | c.name='category')],
+
+                testCategoryOne:[Category.allInstances()->any(c | c.name='Category1')],
+                testCategoryTwo:[Category.allInstances()->any(c | c.name='Category2')],
+                testCategoryThree:[Category.allInstances()->any(c | c.name='Category3')],
+
+                freeUser:[Person.allInstances()->any(p | p.username='free')],
+                otherUser:[Person.allInstances()->any(p | p.username='alice')],
+                premiumUser:[Person.allInstances()->any(p | p.username='premium')],
+                otherPremium:[Person.allInstances()->any(p | p.username='premium2')],
+                otherModerator:[Person.allInstances()->any(p | p.username='moderator2')],
+
+
+                ownEventPublic:[Event.allInstances()->any(e | e.title='Event1 moderator public')],
+                ownEventPublic2:[Event.allInstances()->any(e | e.title='Event2 moderator public')],
+
+                ownEventPrivate3:[Event.allInstances()->any(e | e.title='Event3 moderator private')],                
+
+                othersEvent:[Event.allInstances()->any(e | e.title='Event1 other')],
+                othersEvent2:[Event.allInstances()->any(e | e.title='Event2 other')],
+                othersEvent3:[Event.allInstances()->any(e | e.title='Event3 other')],
+                othersEvent4:[Event.allInstances()->any(e | e.title='Event4 other')],
+                othersEvent5:[Event.allInstances()->any(e | e.title='Event5 other')],                 
+                othersEvent6:[Event.allInstances()->any(e | e.title='Event6 other')],             
+                othersEvent9:[Event.allInstances()->any(e | e.title='Event9 other')],                 
+                othersEvent10:[Event.allInstances()->any(e | e.title='Event10 other')],     
+                othersEvent11:[Event.allInstances()->any(e | e.title='Event11 other')],
+                othersEvent12:[Event.allInstances()->any(e | e.title='Event12 other')],
+
+                privateEventOther:[Event.allInstances()->any(e | e.title='Event1 premium private other')],
+                privateEventOther2:[Event.allInstances()->any(e | e.title='Event2 premium private other')],
+                privateEventOther3:[Event.allInstances()->any(e | e.title='Event3 premium private other')]
+            )
+        }
+    }    
+
+    Button AdminUser_B {
+        String text := ['Admin User Test Cases']
+        Person testAdminUser := [Person.allInstances()->any(p | p.username='admin')]
+
+        event onClick {
+            open EvaluationAdminUserWindow(
+                caller:[$testAdminUser$],
+                role:[Role::ADMIN],
+
+                freeUser1:[Person.allInstances()->any(p | p.name='free1')],
+                freeUser2:[Person.allInstances()->any(p | p.name='free2')],
+                freeUser3:[Person.allInstances()->any(p | p.name='free3')],
+                freeUser4:[Person.allInstances()->any(p | p.name='free4')],
+                freshUser1:[Person.allInstances()->any(p | p.name='fresh1')],
+                freshUser2:[Person.allInstances()->any(p | p.name='fresh2')],
+                freshUser3:[Person.allInstances()->any(p | p.name='fresh3')],
+
+                person:[Person.allInstances()->any(p | p.username='person')],
+                public:[Event.allInstances()->any(e | e.title='public')],
+                private:[Event.allInstances()->any(e | e.title='private')],
+                category:[Category.allInstances()->any(c | c.name='category')],
+
+                testCategoryOne:[Category.allInstances()->any(c | c.name='Category1')],
+                testCategoryTwo:[Category.allInstances()->any(c | c.name='Category2')],
+                testCategoryThree:[Category.allInstances()->any(c | c.name='Category3')],
+
+                freeUser:[Person.allInstances()->any(p | p.username='free')],
+                otherUser:[Person.allInstances()->any(p | p.username='alice')],
+                premiumUser:[Person.allInstances()->any(p | p.username='premium')],
+                otherPremium:[Person.allInstances()->any(p | p.username='premium2')],
+                otherModerator:[Person.allInstances()->any(p | p.username='moderator2')],
+
+
+                ownEventPublic:[Event.allInstances()->any(e | e.title='Event1 admin public')],
+                ownEventPublic2:[Event.allInstances()->any(e | e.title='Event2 admin public')],
+
+                ownEventPrivate3:[Event.allInstances()->any(e | e.title='Event3 admin private')],                
+ 
+                othersEvent:[Event.allInstances()->any(e | e.title='Event1 other')],
+                othersEvent2:[Event.allInstances()->any(e | e.title='Event2 other')],
+                othersEvent3:[Event.allInstances()->any(e | e.title='Event3 other')],
+                othersEvent4:[Event.allInstances()->any(e | e.title='Event4 other')],
+                othersEvent5:[Event.allInstances()->any(e | e.title='Event5 other')],                 
+                othersEvent6:[Event.allInstances()->any(e | e.title='Event6 other')],             
+                othersEvent9:[Event.allInstances()->any(e | e.title='Event9 other')],                 
+                othersEvent10:[Event.allInstances()->any(e | e.title='Event10 other')],     
+                othersEvent11:[Event.allInstances()->any(e | e.title='Event11 other')],
+                othersEvent12:[Event.allInstances()->any(e | e.title='Event12 other')],
+
+                privateEventOther:[Event.allInstances()->any(e | e.title='Event1 premium private other')],
+                privateEventOther2:[Event.allInstances()->any(e | e.title='Event2 premium private other')],
+                privateEventOther3:[Event.allInstances()->any(e | e.title='Event3 premium private other')]
+            )
+        }
+    }        
+
+    Button Back_B {
+        String text := ['Back']
+        event onClick {
+            back
+        }
+    }
+}

@@ -1,0 +1,4550 @@
+
+Window EvaluationADMINUserWindow {
+    
+    
+    Person AUTH0
+    Person VISITOR0
+    Person FREEUSER0
+    Person PREMIUMUSER0
+    Person MODERATOR0
+    Person ADMIN0
+    Person p2
+    Person p3a
+    Person p4a
+    Person p5a
+    Person p6a
+    Person p7a
+    Person p8a
+    Person p9a
+    Person p10a
+    Person p11a
+    Person p12a
+    Person p13a
+    Person p14a
+    Person p17a
+    Person p18a
+    Person p19a
+    Person p20a
+    Person p21a
+    Person p22a
+    Person p23a
+    Category c23a
+    Category c23b
+    Person p24a
+    Person p25a
+    Person p26a
+    Person p27a
+    Person p28a
+    Person p29a
+    Person p30a
+    Person p57
+    Person p59
+    Person p62
+    Person p63
+    Person p64b
+    Person p65
+    Person p66
+    Person p69
+    Person p70
+    Person p71
+    Person p72
+    Person p75
+    Person p76
+    Person p77
+    Person p78
+    Person p79
+    Person p80
+    Person p81
+    Person p82
+    Person p83
+    Person p85
+    Person p87a
+    Person p88a
+    Person p89
+    Person p90
+    Person p91
+    Person p92
+    Person p94
+    Person pp
+    Category c87a
+    Category c87aS
+    Category c87b
+    Category c87bS
+    Category c88a
+    Category c88aS
+    Category c88b
+    Category c88bS
+    Category c89
+    Category c89S
+    Category c90
+    Category c90S
+    Category c91
+    Category c91S
+    Category c91b
+    Category c91bS
+    Category c92
+    Category c92S
+    Category c93b
+    Category c93bS
+    Category c94
+    Category c94S
+    Category c94f
+    Category c94fS
+    Category c95
+    Category c95h
+    Category c95j
+    Category c96
+    Category c96h
+    Category c96j
+    Category c98
+    Category c99h
+    Category c99i
+    Category c99j
+    Category c100h
+    Category c100i
+    Category c100j
+    Category c101h
+    Category c101i
+    Category c101j
+    Category c102h
+    Category c102i
+    Category c102j
+    Category c103h
+    Category c103i
+    Category c103j
+    Event e32
+    Event e33c
+    Event e33d
+    Event e33e
+    Event e33f
+    Event e33gF
+    Event e33gP
+    Event e33gM
+    Event e33gA
+    Event e34c
+    Event e34d
+    Event e34e
+    Event e34f
+    Event e34gF
+    Event e34gP
+    Event e34gM
+    Event e34gA
+    Event e35c
+    Event e35d
+    Event e35e
+    Event e35f
+    Event e35gF
+    Event e35gP
+    Event e35gM
+    Event e35gA
+    Event e36c
+    Event e36d
+    Event e36e
+    Event e36f
+    Event e36gF
+    Event e36gP
+    Event e36gM
+    Event e36gA
+    Event e37c
+    Event e37d
+    Event e37e
+    Event e37f
+    Event e37gF
+    Event e37gP
+    Event e37gM
+    Event e37gA
+    Event e38c
+    Event e38d
+    Event e38e
+    Event e38f
+    Event e38gF
+    Event e38gP
+    Event e38gM
+    Event e38gA
+    Event e39c
+    Event e39d
+    Event e39e
+    Event e39f
+    Event e39gF
+    Event e39gP
+    Event e39gM
+    Event e39gA
+    Event e40c
+    Event e40d
+    Event e40e
+    Event e40f
+    Event e40gF
+    Event e40gP
+    Event e40gM
+    Event e40gA
+    Event e41c
+    Event e41d
+    Event e41e
+    Event e41f
+    Event e41gF
+    Event e41gP
+    Event e41gM
+    Event e41gA
+    Event e42c
+    Event e42d
+    Event e42e
+    Event e42f
+    Event e42gF
+    Event e42gP
+    Event e42gM
+    Event e42gA
+    Event e43c
+    Event e43e
+    Event e43f
+    Event e43gF
+    Event e43gP
+    Event e43gM
+    Event e43gA
+    Event e44c
+    Event e44e
+    Event e44f
+    Event e44gF
+    Event e44gP
+    Event e44gM
+    Event e44gA
+    Event e45c
+    Event e45d
+    Event e45e
+    Event e45f
+    Event e45gF
+    Event e45gP
+    Event e45gM
+    Event e45gA
+    Event e46c
+    Event e46d
+    Event e46e
+    Event e46f
+    Event e46gF
+    Event e46gP
+    Event e46gM
+    Event e46gA
+    Event e47c
+    Event e47d
+    Event e47e
+    Event e47f
+    Event e47gF
+    Event e47gP
+    Event e47gM
+    Event e47gA
+    Event e48c
+    Event e48d
+    Event e48e
+    Event e48f
+    Event e48gF
+    Event e48gP
+    Event e48gM
+    Event e48gA
+    Event e49c
+    Event e49d
+    Event e49e
+    Event e49f
+    Event e49gF
+    Event e49gP
+    Event e49gM
+    Event e49gA
+    Event e50c
+    Event e50d
+    Event e50e
+    Event e50f
+    Event e50gF
+    Event e50gP
+    Event e50gM
+    Event e50gA
+    Event e51c
+    Event e51d
+    Event e51e
+    Event e51f
+    Event e51gF
+    Event e51gP
+    Event e51gM
+    Event e51gA
+    Event e52c
+    Event e52d
+    Event e52e
+    Event e52f
+    Event e52gF
+    Event e52gP
+    Event e52gM
+    Event e52gA
+    Event e53c
+    Event e53d
+    Event e53e
+    Event e53f
+    Event e53gF
+    Event e53gP
+    Event e53gM
+    Event e53gA
+    Event e54c
+    Event e54d
+    Event e54e
+    Event e54f
+    Event e54gF
+    Event e54gP
+    Event e54gM
+    Event e54gA
+    Event e55c
+    Event e55d
+    Event e55e
+    Event e55f
+    Event e55gF
+    Event e55gP
+    Event e55gM
+    Event e55gA
+    Event e56c
+    Event e56cS
+    Event e56e
+    Event e56eS
+    Event e56f
+    Event e56fS
+    Event e56gF
+    Event e56gFS
+    Event e56gP
+    Event e56gPS
+    Event e56gM
+    Event e56gMS
+    Event e56gA
+    Event e56gAS
+    Event e57c
+    Event e57cS
+    Event e57d
+    Event e57dS
+    Event e57e
+    Event e57eS
+    Event e57f
+    Event e57fS
+    Event e57gF
+    Event e57gFS
+    Event e57gP
+    Event e57gPS
+    Event e57gM
+    Event e57gMS
+    Event e57gA
+    Event e57gAS
+    Event e58c
+    Event e58cS
+    Event e58e
+    Event e58eS
+    Event e58f
+    Event e58fS
+    Event e58gF
+    Event e58gFS
+    Event e58gP
+    Event e58gPS
+    Event e58gM
+    Event e58gMS
+    Event e58gA
+    Event e58gAS
+    Event e59c
+    Event e59cS
+    Event e59d
+    Event e59dS
+    Event e59e
+    Event e59eS
+    Event e59f
+    Event e59fS
+    Event e59gF
+    Event e59gFS
+    Event e59gP
+    Event e59gPS
+    Event e59gM
+    Event e59gMS
+    Event e59gA
+    Event e59gAS
+    Event e60d
+    Event e60dS
+    Event e61d
+    Event e61dS
+    Event e62c
+    Event e62cS
+    Event e62d
+    Event e62dS
+    Event e62e
+    Event e62eS
+    Event e62f
+    Event e62fS
+    Event e62gF
+    Event e62gFS
+    Event e62gP
+    Event e62gPS
+    Event e62gM
+    Event e62gMS
+    Event e62gA
+    Event e62gAS
+    Event e63c
+    Event e63cS
+    Event e63d
+    Event e63dS
+    Event e63e
+    Event e63eS
+    Event e63f
+    Event e63fS
+    Event e63gF
+    Event e63gFS
+    Event e63gP
+    Event e63gPS
+    Event e63gM
+    Event e63gMS
+    Event e63gA
+    Event e63gAS
+    Event e64aF
+    Event e64aP
+    Event e64aM
+    Event e64aA
+    Event e64bF
+    Event e64bP
+    Event e64bM
+    Event e64bA
+    Event e65c
+    Event e65cS
+    Event e65d
+    Event e65dS
+    Event e65e
+    Event e65eS
+    Event e65f
+    Event e65fS
+    Event e65gF
+    Event e65gFS
+    Event e65gP
+    Event e65gPS
+    Event e65gM
+    Event e65gMS
+    Event e65gA
+    Event e65gAS
+    Event e66c
+    Event e66cS
+    Event e66d
+    Event e66dS
+    Event e66e
+    Event e66eS
+    Event e66f
+    Event e66fS
+    Event e66gF
+    Event e66gFS
+    Event e66gP
+    Event e66gPS
+    Event e66gM
+    Event e66gMS
+    Event e66gA
+    Event e66gAS
+    Event e67cS
+    Event e67dS
+    Event e67eS
+    Event e67fS
+    Event e67gFS
+    Event e67gPS
+    Event e67gMS
+    Event e67gAS
+    Event e68cS
+    Event e68dS
+    Event e68eS
+    Event e68fS
+    Event e68gFS
+    Event e68gPS
+    Event e68gMS
+    Event e68gAS
+    Event e69c
+    Event e69cS
+    Event e69e
+    Event e69eS
+    Event e69f
+    Event e69fS
+    Event e69gF
+    Event e69gFS
+    Event e69gP
+    Event e69gPS
+    Event e69gM
+    Event e69gMS
+    Event e69gA
+    Event e69gAS
+    Event e70c
+    Event e70cS
+    Event e70e
+    Event e70eS
+    Event e70f
+    Event e70fS
+    Event e70gF
+    Event e70gFS
+    Event e70gP
+    Event e70gPS
+    Event e70gM
+    Event e70gMS
+    Event e70gA
+    Event e70gAS
+    Event e71c
+    Event e71cS
+    Event e71b
+    Event e71bS
+    Event e71e
+    Event e71eS
+    Event e71f
+    Event e71fS
+    Event e71gF
+    Event e71gFS
+    Event e71gP
+    Event e71gPS
+    Event e71gM
+    Event e71gMS
+    Event e71gA
+    Event e71gAS
+    Event e72c
+    Event e72cS
+    Event e72b
+    Event e72bS
+    Event e72e
+    Event e72eS
+    Event e72f
+    Event e72fS
+    Event e72gF
+    Event e72gFS
+    Event e72gP
+    Event e72gPS
+    Event e72gM
+    Event e72gMS
+    Event e72gA
+    Event e72gAS
+    Event e73e
+    Event e73eS
+    Event e73f
+    Event e73fS
+    Event e73gF
+    Event e73gFS
+    Event e73gP
+    Event e73gPS
+    Event e73gM
+    Event e73gMS
+    Event e73gA
+    Event e73gAS
+    Event e74e
+    Event e74eS
+    Event e74f
+    Event e74fS
+    Event e74gF
+    Event e74gFS
+    Event e74gP
+    Event e74gPS
+    Event e74gM
+    Event e74gMS
+    Event e74gA
+    Event e74gAS
+    Event e75c
+    Event e75cS
+    Event e75e
+    Event e75eS
+    Event e75f
+    Event e75fS
+    Event e75gF
+    Event e75gFS
+    Event e75gP
+    Event e75gPS
+    Event e75gM
+    Event e75gMS
+    Event e75gA
+    Event e75gAS
+    Event e76f
+    Event e76fS
+    Event e76gF
+    Event e76gFS
+    Event e76gP
+    Event e76gPS
+    Event e76gM
+    Event e76gMS
+    Event e76gA
+    Event e76gAS
+    Event e77c
+    Event e77cS
+    Event e77e
+    Event e77eS
+    Event e77f
+    Event e77fS
+    Event e77gF
+    Event e77gFS
+    Event e77gP
+    Event e77gPS
+    Event e77gM
+    Event e77gMS
+    Event e77gA
+    Event e77gAS
+    Event e78f
+    Event e78fS
+    Event e78gF
+    Event e78gFS
+    Event e78gP
+    Event e78gPS
+    Event e78gM
+    Event e78gMS
+    Event e78gA
+    Event e78gAS
+    Event e79c
+    Event e79cS
+    Event e79e
+    Event e79eS
+    Event e79f
+    Event e79fS
+    Event e79gF
+    Event e79gFS
+    Event e79gP
+    Event e79gPS
+    Event e79gM
+    Event e79gMS
+    Event e79gA
+    Event e79gAS
+    Event e80c
+    Event e80cS
+    Event e80e
+    Event e80eS
+    Event e80f
+    Event e80fS
+    Event e80gF
+    Event e80gFS
+    Event e80gP
+    Event e80gPS
+    Event e80gM
+    Event e80gMS
+    Event e80gA
+    Event e80gAS
+    Event e81c
+    Event e81cS
+    Event e81b
+    Event e81bS
+    Event e81e
+    Event e81eS
+    Event e81f
+    Event e81fS
+    Event e81gF
+    Event e81gFS
+    Event e81gP
+    Event e81gPS
+    Event e81gM
+    Event e81gMS
+    Event e81gA
+    Event e81gAS
+    Event e82c
+    Event e82cS
+    Event e82b
+    Event e82bS
+    Event e82e
+    Event e82eS
+    Event e82f
+    Event e82fS
+    Event e82gF
+    Event e82gFS
+    Event e82gP
+    Event e82gPS
+    Event e82gM
+    Event e82gMS
+    Event e82gA
+    Event e82gAS
+    Event e83c
+    Event e83cS
+    Event e83b
+    Event e83bS
+    Event e83e
+    Event e83eS
+    Event e83f
+    Event e83fS
+    Event e83gF
+    Event e83gFS
+    Event e83gP
+    Event e83gPS
+    Event e83gM
+    Event e83gMS
+    Event e83gA
+    Event e83gAS
+    Event e84gF
+    Event e84gFS
+    Event e84gP
+    Event e84gPS
+    Event e84gM
+    Event e84gMS
+    Event e84gA
+    Event e84gAS
+    Event e85c
+    Event e85cS
+    Event e85be
+    Event e85beS
+    Event e85e
+    Event e85eS
+    Event e85f
+    Event e85fS
+    Event e85bf
+    Event e85bfS
+    Event e85gF
+    Event e85gFS
+    Event e85gP
+    Event e85gPS
+    Event e85gM
+    Event e85gMS
+    Event e85gA
+    Event e85gAS
+    Event e86gF
+    Event e86gFS
+    Event e86gP
+    Event e86gPS
+    Event e86gM
+    Event e86gMS
+    Event e86gA
+    Event e86gAS
+    Event e95c
+    Event e95cS
+    Event e95d
+    Event e95dS
+    Event e95e
+    Event e95eS
+    Event e95f
+    Event e95fS
+    Event e95gF
+    Event e95gFS
+    Event e95gP
+    Event e95gPS
+    Event e95gM
+    Event e95gMS
+    Event e95gA
+    Event e95gAS
+    Event e95h
+    Event e95hS
+    Event e95j
+    Event e95jS
+    Event e96c
+    Event e96cS
+    Event e96d
+    Event e96dS
+    Event e96e
+    Event e96eS
+    Event e96f
+    Event e96fS
+    Event e96gF
+    Event e96gFS
+    Event e96gP
+    Event e96gPS
+    Event e96gM
+    Event e96gMS
+    Event e96gA
+    Event e96gAS
+    Event e96h
+    Event e96hS
+    Event e96j
+    Event e96jS
+    Person anInvitee
+    Person anotherInvitee
+    Event anEvent
+    Event anotherEvent
+    Event notRequestedEvent
+    Event requestedEvent
+    Event attendingEvent
+    Event managingEvent
+    Event freeuserOwnedEvent
+    Event premiumuserOwnedEvent
+    Event moderatorOwnedEvent
+    Event adminOwnedEvent
+    Invite i2c
+    Invite i2d
+    Invite i2e
+    Invite i2f
+    Invite i2gF
+    Invite i2gP
+    Invite i2gM
+    Invite i2gA
+    Invite i2lF
+    Invite i2lP
+    Invite i2lM
+    Invite i2lA
+    Invite i2mF
+    Invite i2mP
+    Invite i2mM
+    Invite i2mA
+    Invite i3c
+    Invite i3d
+    Invite i3e
+    Invite i3f
+    Invite i3gF
+    Invite i3gP
+    Invite i3gM
+    Invite i3gA
+    Invite i3lF
+    Invite i3lP
+    Invite i3lM
+    Invite i3lA
+    Invite i3mF
+    Invite i3mP
+    Invite i3mM
+    Invite i3mA
+    Invite i4c
+    Invite i4d
+    Invite i4e
+    Invite i4f
+    Invite i4gF
+    Invite i4gP
+    Invite i4gM
+    Invite i4gA
+    Invite i4lF
+    Invite i4lP
+    Invite i4lM
+    Invite i4lA
+    Invite i4mF
+    Invite i4mP
+    Invite i4mM
+    Invite i4mA
+    Invite i5c
+    Invite i5d
+    Invite i5e
+    Invite i5f
+    Invite i5gF
+    Invite i5gP
+    Invite i5gM
+    Invite i5gA
+    Invite i5lF
+    Invite i5lP
+    Invite i5lM
+    Invite i5lA
+    Invite i5mF
+    Invite i5mP
+    Invite i5mM
+    Invite i5mA
+    Person pI17a
+    Person pI18a
+    Event eI19
+    Invite i19F
+    Invite i19P
+    Invite i19M
+    Invite i19A
+    Event eI20
+    Invite i20F
+    Invite i20P
+    Invite i20M
+    Invite i20A
+    Event eI7
+    Invite i7F
+    Invite i7P
+    Invite i7M
+    Invite i7A
+    Event eI7S
+    Invite i7FS
+    Invite i7PS
+    Invite i7MS
+    Invite i7AS
+    Event eI8
+    Invite i8F
+    Invite i8P
+    Invite i8M
+    Invite i8A
+    Event eI8S
+    Invite i8FS
+    Invite i8PS
+    Invite i8MS
+    Invite i8AS
+    Event eI10F
+    Event eI10P
+    Event eI10M
+    Event eI10A
+    Invite i10F
+    Invite i10P
+    Invite i10M
+    Invite i10A
+    Event eI10FS
+    Event eI10PS
+    Event eI10MS
+    Event eI10AS
+    Invite i10FS
+    Invite i10PS
+    Invite i10MS
+    Invite i10AS
+    Event eI9F
+    Event eI9P
+    Event eI9M
+    Event eI9A
+    Invite i9F
+    Invite i9P
+    Invite i9M
+    Invite i9A
+    Event eI9FS
+    Event eI9PS
+    Event eI9MS
+    Event eI9AS
+    Invite i9FS
+    Invite i9PS
+    Invite i9MS
+    Invite i9AS
+    Invite i6cF
+    Invite i6cP
+    Invite i6cM
+    Invite i6cA
+    Invite i6cFS
+    Invite i6cPS
+    Invite i6cMS
+    Invite i6cAS
+    Invite i6dF
+    Invite i6dP
+    Invite i6dM
+    Invite i6dA
+    Invite i6dFS
+    Invite i6dPS
+    Invite i6dMS
+    Invite i6dAS
+    Invite i6eF
+    Invite i6eP
+    Invite i6eM
+    Invite i6eA
+    Invite i6eFS
+    Invite i6ePS
+    Invite i6eMS
+    Invite i6eAS
+    Invite i6fF
+    Invite i6fP
+    Invite i6fM
+    Invite i6fA
+    Invite i6fFS
+    Invite i6fPS
+    Invite i6fMS
+    Invite i6fAS
+    Invite i6gF
+    Invite i6gFS
+    Invite i6gP
+    Invite i6gPS
+    Invite i6gM
+    Invite i6gMS
+    Invite i6gA
+    Invite i6gAS
+    Invite i11F
+    Invite i11P
+    Invite i11M
+    Invite i11A
+    Invite i12F
+    Invite i12P
+    Invite i12M
+    Invite i12A
+    Invite i13F
+    Invite i13P
+    Invite i13M
+    Invite i13A
+    Invite i14F
+    Invite i14P
+    Invite i14M
+    Invite i14A
+    Invite i15F
+    Invite i15P
+    Invite i15M
+    Invite i15A
+    Invite i16F
+    Invite i16P
+    Invite i16M
+    Invite i16A
+
+    Integer passed := [0]
+    String failedTestCases := ['']
+
+    Label Passed_L {
+        String text := ['Number of passed test cases: ' + $EvaluationADMINUserWindow.passed$.toString()]
+    }
+
+    Label Failed_L {
+        String text := ['Failed the following test cases: ' + $EvaluationADMINUserWindow.failedTestCases$]
+    }
+
+    Button TestCases_B {
+        String text:= ['Run Test Cases']
+        String varADMIN3
+        String varADMIN4
+        String varADMIN5
+        String varADMIN6
+        String varADMIN7
+        String varADMIN8
+        Role varADMIN9
+        Role varADMIN10
+        Set(Event) varADMIN11
+        Set(Event) varADMIN12
+        Set(Event) varADMIN13
+        Set(Event) varADMIN14
+        Set(Event) varADMIN15
+        Set(Event) varADMIN16
+        Set(Event) varADMIN17
+        Set(Event) varADMIN18
+        Set(Category) varADMIN19
+        Set(Category) varADMIN20
+        Set(Category) varADMIN21
+        Set(Category) varADMIN22
+        String varADMIN24
+        String varADMIN25
+        String varADMIN26
+        String varADMIN27
+        String varADMIN28
+        String varADMIN29
+        String varADMIN30
+        String varADMIN31
+        String varADMIN32
+        String varADMIN33
+        String varADMIN34
+        String varADMIN35
+        String varADMIN36
+        String varADMIN37
+        String varADMIN38
+        String varADMIN39
+        String varADMIN40
+        String varADMIN41
+        String varADMIN42
+        String varADMIN43
+        Boolean varADMIN44
+        Boolean varADMIN45
+        Boolean varADMIN46
+        Boolean varADMIN47
+        Boolean varADMIN48
+        Boolean varADMIN49
+        Boolean varADMIN50
+        Boolean varADMIN51
+        Boolean varADMIN52
+        Boolean varADMIN53
+        Person varADMIN54
+        Person varADMIN55
+        Person varADMIN56
+        Person varADMIN57
+        Person varADMIN58
+        Person varADMIN59
+        Person varADMIN60
+        Person varADMIN61
+        Person varADMIN62
+        Person varADMIN63
+        Set(Person) varADMIN64
+        Set(Person) varADMIN65
+        Set(Person) varADMIN66
+        Set(Person) varADMIN67
+        Set(Person) varADMIN68
+        Set(Person) varADMIN69
+        Set(Person) varADMIN70
+        Set(Person) varADMIN71
+        Set(Person) varADMIN72
+        Set(Person) varADMIN73
+        Set(Person) varADMIN74
+        Set(Person) varADMIN75
+        Set(Person) varADMIN76
+        Set(Person) varADMIN77
+        Set(Person) varADMIN78
+        Set(Person) varADMIN79
+        Set(Person) varADMIN80
+        Set(Person) varADMIN81
+        Set(Person) varADMIN82
+        Set(Person) varADMIN83
+        Set(Category) varADMIN84
+        Set(Category) varADMIN85
+        Set(Category) varADMIN86
+        Set(Category) varADMIN87
+        Set(Category) varADMIN88
+        Set(Category) varADMIN89
+        Set(Category) varADMIN90
+        Set(Category) varADMIN91
+        Set(Category) varADMIN92
+        Set(Category) varADMIN93
+        Set(Person) varADMIN94
+        Set(Person) varADMIN95
+        Set(Person) varADMIN96
+        Set(Person) varADMIN97
+        Set(Person) varADMIN98
+        Set(Person) varADMIN99
+        Set(Person) varADMIN100
+        Set(Person) varADMIN101
+        Set(Person) varADMIN102
+        Set(Person) varADMIN103
+        String varADMIN105
+        String varADMIN106
+        String varADMIN107
+        Set(Person) varADMIN108
+        Set(Person) varADMIN109
+        Set(Person) varADMIN110
+        Set(Person) varADMIN111
+        Set(Person) varADMIN112
+        Set(Person) varADMIN113
+        Set(Event) varADMIN114
+        Set(Event) varADMIN115
+        Set(Event) varADMIN116
+
+        event onClick {
+            EvaluationADMINUserWindow.passed:= [0]
+            EvaluationADMINUserWindow.failedTestCases:= ['']
+            
+            
+            try {
+                varADMIN2 := new Person
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 1 ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                delete [$EvaluationADMINUserWindow.p2$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 2 ']
+            }
+            
+            
+            try {
+                varADMIN3 := [$EvaluationADMINUserWindow.p3a$.name]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 3a ']
+            }
+            
+            
+            try {
+                varADMIN4 := [$EvaluationADMINUserWindow.caller$.name]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 3b ']
+            }
+            
+            
+            try {
+                varADMIN5 := [$EvaluationADMINUserWindow.p4a$.username]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 4a ']
+            }
+            
+            
+            try {
+                varADMIN6 := [$EvaluationADMINUserWindow.caller$.username]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 4b ']
+            }
+            
+            
+            try {
+                varADMIN7 := [$EvaluationADMINUserWindow.p5a$.password]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 5a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN8 := [$EvaluationADMINUserWindow.caller$.password]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 5b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN9 := [$EvaluationADMINUserWindow.p6a$.role]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 6a ']
+            }
+            
+            
+            try {
+                varADMIN10 := [$EvaluationADMINUserWindow.caller$.role]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 6b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p7a$.name] := ['something']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 7a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.name] := ['something']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 7b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p8a$.name] := ['something else']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 8a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.name] := ['something else']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 8b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p9a$.name] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 9a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.name] := [null]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 9b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p10a$.username] := ['something']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 10a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p11a$.username] := ['something else']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 11a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.username] := ['something else']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 11b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p12a$.username] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 12a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p13a$.password] := ['something']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 13a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p14a$.password] := ['something else']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 14a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.password] := ['something else']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 14b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p17a$.role] := [Role::FREEUSER]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 17a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p18a$.role] := [Role::AUTH]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 18a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p19a$.role] := [Role::ADMIN]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 19a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p20a$.role] := [Role::AUTH]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 20a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.role] := [Role::AUTH]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 20b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p21a$.role] := [Role::PREMIUMUSER]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 21a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.role] := [Role::PREMIUMUSER]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 21b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p22a$.role] := [Role::ADMIN]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 22a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.role] := [Role::ADMIN]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 22b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p23a$.role] := [Role::FREEUSER]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 23a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p24a$.role] := [Role::VISITOR]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 24a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.role] := [Role::VISITOR]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 24b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN11 := [$EvaluationADMINUserWindow.p25a$.requests]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 25a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN12 := [$EvaluationADMINUserWindow.caller$.requests]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 25b ']
+            }
+            
+            
+            try {
+                varADMIN13 := [$EvaluationADMINUserWindow.p26a$.events]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 26a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN14 := [$EvaluationADMINUserWindow.caller$.events]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 26b ']
+            }
+            
+            
+            try {
+                varADMIN15 := [$EvaluationADMINUserWindow.p27a$.attends]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 27a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN16 := [$EvaluationADMINUserWindow.caller$.attends]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 27b ']
+            }
+            
+            
+            try {
+                varADMIN17 := [$EvaluationADMINUserWindow.p28a$.manages]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 28a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN18 := [$EvaluationADMINUserWindow.caller$.manages]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 28b ']
+            }
+            
+            
+            try {
+                varADMIN19 := [$EvaluationADMINUserWindow.p29a$.subscriptions]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 29a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN20 := [$EvaluationADMINUserWindow.caller$.subscriptions]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 29b ']
+            }
+            
+            
+            try {
+                varADMIN21 := [$EvaluationADMINUserWindow.p30a$.moderates]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 30a ']
+            }
+            
+            
+            try {
+                varADMIN22 := [$EvaluationADMINUserWindow.caller$.moderates]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 30b ']
+            }
+            
+            
+            try {
+                varADMIN23 := new Event
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 31 ']
+            }
+            
+            
+            try {
+                delete [$EvaluationADMINUserWindow.e32$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 32 ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN24 := [$EvaluationADMINUserWindow.e33c$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 33c ']
+            }
+            
+            
+            try {
+                varADMIN25 := [$EvaluationADMINUserWindow.e33d$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 33d ']
+            }
+            
+            
+            try {
+                varADMIN26 := [$EvaluationADMINUserWindow.e33e$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 33e ']
+            }
+            
+            
+            try {
+                varADMIN27 := [$EvaluationADMINUserWindow.e33f$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 33f ']
+            }
+            
+            
+            try {
+                varADMIN28 := [$EvaluationADMINUserWindow.e33gA$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 33g ']
+            }
+            
+            
+            try {
+                varADMIN29 := [$EvaluationADMINUserWindow.e34c$.title]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 34c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN30 := [$EvaluationADMINUserWindow.e34d$.title]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 34d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN31 := [$EvaluationADMINUserWindow.e34e$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 34e ']
+            }
+            
+            
+            try {
+                varADMIN32 := [$EvaluationADMINUserWindow.e34f$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 34f ']
+            }
+            
+            
+            try {
+                varADMIN33 := [$EvaluationADMINUserWindow.e34gA$.title]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 34g ']
+            }
+            
+            
+            try {
+                varADMIN34 := [$EvaluationADMINUserWindow.e35c$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 35c ']
+            }
+            
+            
+            try {
+                varADMIN35 := [$EvaluationADMINUserWindow.e35d$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 35d ']
+            }
+            
+            
+            try {
+                varADMIN36 := [$EvaluationADMINUserWindow.e35e$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 35e ']
+            }
+            
+            
+            try {
+                varADMIN37 := [$EvaluationADMINUserWindow.e35f$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 35f ']
+            }
+            
+            
+            try {
+                varADMIN38 := [$EvaluationADMINUserWindow.e35gA$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 35g ']
+            }
+            
+            
+            try {
+                varADMIN39 := [$EvaluationADMINUserWindow.e36c$.description]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 36c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN40 := [$EvaluationADMINUserWindow.e36d$.description]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 36d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN41 := [$EvaluationADMINUserWindow.e36e$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 36e ']
+            }
+            
+            
+            try {
+                varADMIN42 := [$EvaluationADMINUserWindow.e36f$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 36f ']
+            }
+            
+            
+            try {
+                varADMIN43 := [$EvaluationADMINUserWindow.e36gA$.description]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 36g ']
+            }
+            
+            
+            try {
+                varADMIN44 := [$EvaluationADMINUserWindow.e37c$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 37c ']
+            }
+            
+            
+            try {
+                varADMIN45 := [$EvaluationADMINUserWindow.e37d$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 37d ']
+            }
+            
+            
+            try {
+                varADMIN46 := [$EvaluationADMINUserWindow.e37e$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 37e ']
+            }
+            
+            
+            try {
+                varADMIN47 := [$EvaluationADMINUserWindow.e37f$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 37f ']
+            }
+            
+            
+            try {
+                varADMIN48 := [$EvaluationADMINUserWindow.e37gA$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 37g ']
+            }
+            
+            
+            try {
+                varADMIN49 := [$EvaluationADMINUserWindow.e38c$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 38c ']
+            }
+            
+            
+            try {
+                varADMIN50 := [$EvaluationADMINUserWindow.e38d$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 38d ']
+            }
+            
+            
+            try {
+                varADMIN51 := [$EvaluationADMINUserWindow.e38e$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 38e ']
+            }
+            
+            
+            try {
+                varADMIN52 := [$EvaluationADMINUserWindow.e38f$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 38f ']
+            }
+            
+            
+            try {
+                varADMIN53 := [$EvaluationADMINUserWindow.e38gA$.private]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 38g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e39c$.title] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 39c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e39d$.title] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 39d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e39e$.title] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 39e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e39f$.title] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 39f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e39gA$.title] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 39g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e40c$.title] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 40c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e40d$.title] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 40d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e40e$.title] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 40e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e40f$.title] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 40f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e40gA$.title] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 40g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e41c$.description] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 41c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e41d$.description] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 41d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e41e$.description] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 41e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e41f$.description] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 41f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e41gA$.description] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 41g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e42c$.description] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 42c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e42d$.description] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 42d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e42e$.description] := ['']
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 42e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e42f$.description] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 42f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e42gA$.description] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 42g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e43c$.private] := [FALSE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 43c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e43e$.private] := [FALSE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 43e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e43f$.private] := [FALSE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 43f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e43gA$.private] := [FALSE]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 43g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e44c$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 44c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e44e$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 44e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e44f$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 44f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e44gA$.private] := [TRUE]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 44g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e45c$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 45c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e45d$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 45d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e45e$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 45e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e45f$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 45f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e45gA$.private] := [TRUE]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 45g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN54 := [$EvaluationADMINUserWindow.e46c$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 46c ']
+            }
+            
+            
+            try {
+                varADMIN55 := [$EvaluationADMINUserWindow.e46d$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 46d ']
+            }
+            
+            
+            try {
+                varADMIN56 := [$EvaluationADMINUserWindow.e46e$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 46e ']
+            }
+            
+            
+            try {
+                varADMIN57 := [$EvaluationADMINUserWindow.e46f$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 46f ']
+            }
+            
+            
+            try {
+                varADMIN58 := [$EvaluationADMINUserWindow.e46gA$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 46g ']
+            }
+            
+            
+            try {
+                varADMIN59 := [$EvaluationADMINUserWindow.e47c$.owner]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 47c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN60 := [$EvaluationADMINUserWindow.e47d$.owner]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 47d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN61 := [$EvaluationADMINUserWindow.e47e$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 47e ']
+            }
+            
+            
+            try {
+                varADMIN62 := [$EvaluationADMINUserWindow.e47f$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 47f ']
+            }
+            
+            
+            try {
+                varADMIN63 := [$EvaluationADMINUserWindow.e47gA$.owner]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 47g ']
+            }
+            
+            
+            try {
+                varADMIN64 := [$EvaluationADMINUserWindow.e48c$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 48c ']
+            }
+            
+            
+            try {
+                varADMIN65 := [$EvaluationADMINUserWindow.e48d$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 48d ']
+            }
+            
+            
+            try {
+                varADMIN66 := [$EvaluationADMINUserWindow.e48e$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 48e ']
+            }
+            
+            
+            try {
+                varADMIN67 := [$EvaluationADMINUserWindow.e48f$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 48f ']
+            }
+            
+            
+            try {
+                varADMIN68 := [$EvaluationADMINUserWindow.e48gA$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 48g ']
+            }
+            
+            
+            try {
+                varADMIN69 := [$EvaluationADMINUserWindow.e49c$.attendants]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 49c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN70 := [$EvaluationADMINUserWindow.e49d$.attendants]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 49d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN71 := [$EvaluationADMINUserWindow.e49e$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 49e ']
+            }
+            
+            
+            try {
+                varADMIN72 := [$EvaluationADMINUserWindow.e49f$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 49f ']
+            }
+            
+            
+            try {
+                varADMIN73 := [$EvaluationADMINUserWindow.e49gA$.attendants]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 49g ']
+            }
+            
+            
+            try {
+                varADMIN74 := [$EvaluationADMINUserWindow.e50c$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 50c ']
+            }
+            
+            
+            try {
+                varADMIN75 := [$EvaluationADMINUserWindow.e50d$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 50d ']
+            }
+            
+            
+            try {
+                varADMIN76 := [$EvaluationADMINUserWindow.e50e$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 50e ']
+            }
+            
+            
+            try {
+                varADMIN77 := [$EvaluationADMINUserWindow.e50f$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 50f ']
+            }
+            
+            
+            try {
+                varADMIN78 := [$EvaluationADMINUserWindow.e50gA$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 50g ']
+            }
+            
+            
+            try {
+                varADMIN79 := [$EvaluationADMINUserWindow.e51c$.managedBy]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 51c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN80 := [$EvaluationADMINUserWindow.e51d$.managedBy]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 51d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN81 := [$EvaluationADMINUserWindow.e51e$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 51e ']
+            }
+            
+            
+            try {
+                varADMIN82 := [$EvaluationADMINUserWindow.e51f$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 51f ']
+            }
+            
+            
+            try {
+                varADMIN83 := [$EvaluationADMINUserWindow.e51gA$.managedBy]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 51g ']
+            }
+            
+            
+            try {
+                varADMIN84 := [$EvaluationADMINUserWindow.e52c$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 52c ']
+            }
+            
+            
+            try {
+                varADMIN85 := [$EvaluationADMINUserWindow.e52d$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 52d ']
+            }
+            
+            
+            try {
+                varADMIN86 := [$EvaluationADMINUserWindow.e52e$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 52e ']
+            }
+            
+            
+            try {
+                varADMIN87 := [$EvaluationADMINUserWindow.e52f$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 52f ']
+            }
+            
+            
+            try {
+                varADMIN88 := [$EvaluationADMINUserWindow.e52gA$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 52g ']
+            }
+            
+            
+            try {
+                varADMIN89 := [$EvaluationADMINUserWindow.e53c$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 53c ']
+            }
+            
+            
+            try {
+                varADMIN90 := [$EvaluationADMINUserWindow.e53d$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 53d ']
+            }
+            
+            
+            try {
+                varADMIN91 := [$EvaluationADMINUserWindow.e53e$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 53e ']
+            }
+            
+            
+            try {
+                varADMIN92 := [$EvaluationADMINUserWindow.e53f$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 53f ']
+            }
+            
+            
+            try {
+                varADMIN93 := [$EvaluationADMINUserWindow.e53gA$.categories]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 53g ']
+            }
+            
+            
+            try {
+                varADMIN94 := [$EvaluationADMINUserWindow.e54c$.requesters]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 54c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN95 := [$EvaluationADMINUserWindow.e54d$.requesters]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 54d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN96 := [$EvaluationADMINUserWindow.e54e$.requesters]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 54e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN97 := [$EvaluationADMINUserWindow.e54f$.requesters]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 54f ']
+            }
+            
+            
+            try {
+                varADMIN98 := [$EvaluationADMINUserWindow.e54gA$.requesters]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 54g ']
+            }
+            
+            
+            try {
+                varADMIN99 := [$EvaluationADMINUserWindow.e55c$.requesters]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 55c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN100 := [$EvaluationADMINUserWindow.e55d$.requesters]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 55d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN101 := [$EvaluationADMINUserWindow.e55e$.requesters]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 55e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN102 := [$EvaluationADMINUserWindow.e55f$.requesters]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 55f ']
+            }
+            
+            
+            try {
+                varADMIN103 := [$EvaluationADMINUserWindow.e55gA$.requesters]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 55g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.requests] += [$EvaluationADMINUserWindow.e56c$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 56c ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e56cS$.requesters] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 56cS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p57$.requests] += [$EvaluationADMINUserWindow.e57c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e57cS$.requesters] += [$EvaluationADMINUserWindow.p57$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p57$.requests] += [$EvaluationADMINUserWindow.e57d$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e57dS$.requesters] += [$EvaluationADMINUserWindow.p57$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p57$.requests] += [$EvaluationADMINUserWindow.e57e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e57eS$.requesters] += [$EvaluationADMINUserWindow.p57$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p57$.requests] += [$EvaluationADMINUserWindow.e57f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e57fS$.requesters] += [$EvaluationADMINUserWindow.p57$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p57$.requests] += [$EvaluationADMINUserWindow.e57gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e57gAS$.requesters] += [$EvaluationADMINUserWindow.p57$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 57gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.requests] += [$EvaluationADMINUserWindow.e58c$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 58c ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e58cS$.requesters] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 58cS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p59$.requests] += [$EvaluationADMINUserWindow.e59c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e59cS$.requesters] += [$EvaluationADMINUserWindow.p59$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p59$.requests] += [$EvaluationADMINUserWindow.e59d$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e59dS$.requesters] += [$EvaluationADMINUserWindow.p59$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p59$.requests] += [$EvaluationADMINUserWindow.e59e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e59eS$.requesters] += [$EvaluationADMINUserWindow.p59$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p59$.requests] += [$EvaluationADMINUserWindow.e59f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e59fS$.requesters] += [$EvaluationADMINUserWindow.p59$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p59$.requests] += [$EvaluationADMINUserWindow.e59gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e59gAS$.requesters] += [$EvaluationADMINUserWindow.p59$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 59gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.requests] -= [$EvaluationADMINUserWindow.e60d$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 60d ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e60dS$.requesters] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 60dS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.requests] -= [$EvaluationADMINUserWindow.e61d$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 61d ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e61dS$.requesters] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 61dS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p62$.requests] -= [$EvaluationADMINUserWindow.e62c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e62cS$.requesters] -= [$EvaluationADMINUserWindow.p62$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p62$.requests] -= [$EvaluationADMINUserWindow.e62d$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e62dS$.requesters] -= [$EvaluationADMINUserWindow.p62$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p62$.requests] -= [$EvaluationADMINUserWindow.e62e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e62eS$.requesters] -= [$EvaluationADMINUserWindow.p62$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p62$.requests] -= [$EvaluationADMINUserWindow.e62f$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e62fS$.requesters] -= [$EvaluationADMINUserWindow.p62$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p62$.requests] -= [$EvaluationADMINUserWindow.e62gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e62gAS$.requesters] -= [$EvaluationADMINUserWindow.p62$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 62gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p63$.requests] -= [$EvaluationADMINUserWindow.e63c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e63cS$.requesters] -= [$EvaluationADMINUserWindow.p63$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p63$.requests] -= [$EvaluationADMINUserWindow.e63d$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e63dS$.requesters] -= [$EvaluationADMINUserWindow.p63$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p63$.requests] -= [$EvaluationADMINUserWindow.e63e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e63eS$.requesters] -= [$EvaluationADMINUserWindow.p63$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p63$.requests] -= [$EvaluationADMINUserWindow.e63f$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e63fS$.requesters] -= [$EvaluationADMINUserWindow.p63$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p63$.requests] -= [$EvaluationADMINUserWindow.e63gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e63gAS$.requesters] -= [$EvaluationADMINUserWindow.p63$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 63gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e64aA$.owner] := []
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 64a ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e64bA$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 64b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p65$.events] += [$EvaluationADMINUserWindow.e65c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e65cS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p65$.events] += [$EvaluationADMINUserWindow.e65d$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e65dS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p65$.events] += [$EvaluationADMINUserWindow.e65e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e65eS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p65$.events] += [$EvaluationADMINUserWindow.e65f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e65fS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p65$.events] += [$EvaluationADMINUserWindow.e65gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e65gAS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 65gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p66$.events] += [$EvaluationADMINUserWindow.e66c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e66cS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p66$.events] += [$EvaluationADMINUserWindow.e66d$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e66dS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p66$.events] += [$EvaluationADMINUserWindow.e66e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e66eS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p66$.events] += [$EvaluationADMINUserWindow.e66f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e66fS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p66$.events] += [$EvaluationADMINUserWindow.e66gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e66gAS$.owner] := []
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 66gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e67cS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 67cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e67dS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 67dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e67eS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 67eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e67fS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 67fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e67gAS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 67gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e68cS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 68cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e68dS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 68dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e68eS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 68eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e68fS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 68fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e68gAS$.owner] := [null]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 68gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p69$.attends] += [$EvaluationADMINUserWindow.e69c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e69cS$.attendants] += [$EvaluationADMINUserWindow.p69$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p69$.attends] += [$EvaluationADMINUserWindow.e69e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e69eS$.attendants] += [$EvaluationADMINUserWindow.p69$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p69$.attends] += [$EvaluationADMINUserWindow.e69f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e69fS$.attendants] += [$EvaluationADMINUserWindow.p69$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p69$.attends] += [$EvaluationADMINUserWindow.e69gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e69gAS$.attendants] += [$EvaluationADMINUserWindow.p69$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 69gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p70$.attends] += [$EvaluationADMINUserWindow.e70c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e70cS$.attendants] += [$EvaluationADMINUserWindow.p70$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p70$.attends] += [$EvaluationADMINUserWindow.e70e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e70eS$.attendants] += [$EvaluationADMINUserWindow.p70$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p70$.attends] += [$EvaluationADMINUserWindow.e70f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e70fS$.attendants] += [$EvaluationADMINUserWindow.p70$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p70$.attends] += [$EvaluationADMINUserWindow.e70gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e70gAS$.attendants] += [$EvaluationADMINUserWindow.p70$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 70gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p71$.attends] += [$EvaluationADMINUserWindow.e71c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e71cS$.attendants] += [$EvaluationADMINUserWindow.p71$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] += [$EvaluationADMINUserWindow.e71b$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e71bS$.attendants] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71bS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p71$.attends] += [$EvaluationADMINUserWindow.e71e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e71eS$.attendants] += [$EvaluationADMINUserWindow.p71$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p71$.attends] += [$EvaluationADMINUserWindow.e71f$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e71fS$.attendants] += [$EvaluationADMINUserWindow.p71$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p71$.attends] += [$EvaluationADMINUserWindow.e71gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e71gAS$.attendants] += [$EvaluationADMINUserWindow.p71$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 71gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p72$.attends] += [$EvaluationADMINUserWindow.e72c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e72cS$.attendants] += [$EvaluationADMINUserWindow.p72$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] += [$EvaluationADMINUserWindow.e72b$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e72bS$.attendants] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72bS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p72$.attends] += [$EvaluationADMINUserWindow.e72e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e72eS$.attendants] += [$EvaluationADMINUserWindow.p72$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p72$.attends] += [$EvaluationADMINUserWindow.e72f$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e72fS$.attendants] += [$EvaluationADMINUserWindow.p72$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p72$.attends] += [$EvaluationADMINUserWindow.e72gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e72gAS$.attendants] += [$EvaluationADMINUserWindow.p72$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 72gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] -= [$EvaluationADMINUserWindow.e73e$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 73e ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e73eS$.attendants] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 73eS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] -= [$EvaluationADMINUserWindow.e73f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 73f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e73fS$.attendants] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 73fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] -= [$EvaluationADMINUserWindow.e73gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 73g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e73gAS$.attendants] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 73gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] -= [$EvaluationADMINUserWindow.e74e$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 74e ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e74eS$.attendants] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 74eS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] -= [$EvaluationADMINUserWindow.e74f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 74f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e74fS$.attendants] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 74fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.attends] -= [$EvaluationADMINUserWindow.e74gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 74g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e74gAS$.attendants] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 74gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p75$.attends] -= [$EvaluationADMINUserWindow.e75c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e75cS$.attendants] -= [$EvaluationADMINUserWindow.p75$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p75$.attends] -= [$EvaluationADMINUserWindow.e75e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e75eS$.attendants] -= [$EvaluationADMINUserWindow.p75$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p75$.attends] -= [$EvaluationADMINUserWindow.e75f$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e75fS$.attendants] -= [$EvaluationADMINUserWindow.p75$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p75$.attends] -= [$EvaluationADMINUserWindow.e75gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e75gAS$.attendants] -= [$EvaluationADMINUserWindow.p75$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 75gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p76$.attends] -= [$EvaluationADMINUserWindow.e76f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 76f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e76fS$.attendants] -= [$EvaluationADMINUserWindow.p76$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 76fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p76$.attends] -= [$EvaluationADMINUserWindow.e76gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 76g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e76gAS$.attendants] -= [$EvaluationADMINUserWindow.p76$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 76gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p77$.attends] -= [$EvaluationADMINUserWindow.e77c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e77cS$.attendants] -= [$EvaluationADMINUserWindow.p77$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p77$.attends] -= [$EvaluationADMINUserWindow.e77e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e77eS$.attendants] -= [$EvaluationADMINUserWindow.p77$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p77$.attends] -= [$EvaluationADMINUserWindow.e77f$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e77fS$.attendants] -= [$EvaluationADMINUserWindow.p77$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p77$.attends] -= [$EvaluationADMINUserWindow.e77gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e77gAS$.attendants] -= [$EvaluationADMINUserWindow.p77$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 77gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p78$.attends] -= [$EvaluationADMINUserWindow.e78f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 78f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e78fS$.attendants] -= [$EvaluationADMINUserWindow.p78$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 78fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p78$.attends] -= [$EvaluationADMINUserWindow.e78gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 78g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e78gAS$.attendants] -= [$EvaluationADMINUserWindow.p78$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 78gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p79$.manages] += [$EvaluationADMINUserWindow.e79c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e79cS$.managedBy] += [$EvaluationADMINUserWindow.p79$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p79$.manages] += [$EvaluationADMINUserWindow.e79e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e79eS$.managedBy] += [$EvaluationADMINUserWindow.p79$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p79$.manages] += [$EvaluationADMINUserWindow.e79f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e79fS$.managedBy] += [$EvaluationADMINUserWindow.p79$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p79$.manages] += [$EvaluationADMINUserWindow.e79gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e79gAS$.managedBy] += [$EvaluationADMINUserWindow.p79$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 79gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p80$.manages] += [$EvaluationADMINUserWindow.e80c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e80cS$.managedBy] += [$EvaluationADMINUserWindow.p80$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p80$.manages] += [$EvaluationADMINUserWindow.e80e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e80eS$.managedBy] += [$EvaluationADMINUserWindow.p80$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p80$.manages] += [$EvaluationADMINUserWindow.e80f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e80fS$.managedBy] += [$EvaluationADMINUserWindow.p80$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p80$.manages] += [$EvaluationADMINUserWindow.e80gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e80gAS$.managedBy] += [$EvaluationADMINUserWindow.p80$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 80gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p81$.manages] += [$EvaluationADMINUserWindow.e81c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e81cS$.managedBy] += [$EvaluationADMINUserWindow.p81$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p81$.manages] += [$EvaluationADMINUserWindow.e81e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e81eS$.managedBy] += [$EvaluationADMINUserWindow.p81$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] += [$EvaluationADMINUserWindow.e81b$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e81bS$.managedBy] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81bS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p81$.manages] += [$EvaluationADMINUserWindow.e81f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e81fS$.managedBy] += [$EvaluationADMINUserWindow.p81$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p81$.manages] += [$EvaluationADMINUserWindow.e81gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e81gAS$.managedBy] += [$EvaluationADMINUserWindow.p81$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 81gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p82$.manages] += [$EvaluationADMINUserWindow.e82c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e82cS$.managedBy] += [$EvaluationADMINUserWindow.p82$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p82$.manages] += [$EvaluationADMINUserWindow.e82e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e82eS$.managedBy] += [$EvaluationADMINUserWindow.p82$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] += [$EvaluationADMINUserWindow.e82b$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e82bS$.managedBy] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82bS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p82$.manages] += [$EvaluationADMINUserWindow.e82f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e82fS$.managedBy] += [$EvaluationADMINUserWindow.p82$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p82$.manages] += [$EvaluationADMINUserWindow.e82gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e82gAS$.managedBy] += [$EvaluationADMINUserWindow.p82$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 82gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p83$.manages] -= [$EvaluationADMINUserWindow.e83c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e83cS$.managedBy] -= [$EvaluationADMINUserWindow.p83$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p83$.manages] -= [$EvaluationADMINUserWindow.e83e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e83eS$.managedBy] -= [$EvaluationADMINUserWindow.p83$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p83$.manages] -= [$EvaluationADMINUserWindow.e83f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e83fS$.managedBy] -= [$EvaluationADMINUserWindow.p83$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] -= [$EvaluationADMINUserWindow.e83b$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e83bS$.managedBy] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83bS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p83$.manages] -= [$EvaluationADMINUserWindow.e83gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e83gAS$.managedBy] -= [$EvaluationADMINUserWindow.p83$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 83gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] -= [$EvaluationADMINUserWindow.e84gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 84g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e84gAS$.managedBy] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 84gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p85$.manages] -= [$EvaluationADMINUserWindow.e85c$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e85cS$.managedBy] -= [$EvaluationADMINUserWindow.p85$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p85$.manages] -= [$EvaluationADMINUserWindow.e85e$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e85eS$.managedBy] -= [$EvaluationADMINUserWindow.p85$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] -= [$EvaluationADMINUserWindow.e85be$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85be ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e85beS$.managedBy] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85beS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p85$.manages] -= [$EvaluationADMINUserWindow.e85f$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85f ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e85fS$.managedBy] -= [$EvaluationADMINUserWindow.p85$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85fS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] -= [$EvaluationADMINUserWindow.e85bf$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85bf ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e85bfS$.managedBy] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85bfS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p85$.manages] -= [$EvaluationADMINUserWindow.e85gA$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e85gAS$.managedBy] -= [$EvaluationADMINUserWindow.p85$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 85gS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.manages] -= [$EvaluationADMINUserWindow.e86gA$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 86g ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e86gAS$.managedBy] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 86gS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p87a$.subscriptions] += [$EvaluationADMINUserWindow.c87a$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 87a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c87aS$.subscribers] += [$EvaluationADMINUserWindow.p87a$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 87aS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.subscriptions] += [$EvaluationADMINUserWindow.c87bS$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 87b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c87bS$.subscribers] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 87bS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p88a$.subscriptions] -= [$EvaluationADMINUserWindow.c88a$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 88a ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c88aS$.subscribers] -= [$EvaluationADMINUserWindow.p88a$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 88aS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.subscriptions] -= [$EvaluationADMINUserWindow.c88b$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 88b ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c88bS$.subscribers] -= [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 88bS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p89$.moderates] += [$EvaluationADMINUserWindow.c89$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 89 ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c89S$.moderators] += [$EvaluationADMINUserWindow.p89$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 89S ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p90$.moderates] += [$EvaluationADMINUserWindow.c90$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 90 ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c90S$.moderators] += [$EvaluationADMINUserWindow.p90$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 90S ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p91$.moderates] += [$EvaluationADMINUserWindow.c91$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 91 ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c91S$.moderators] += [$EvaluationADMINUserWindow.p91$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 91S ']
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p92$.moderates] += [$EvaluationADMINUserWindow.c92$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 92 ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c92S$.moderators] += [$EvaluationADMINUserWindow.p92$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 92S ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.caller$.moderates] += [$EvaluationADMINUserWindow.c93b$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 93b ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c93bS$.moderators] += [$EvaluationADMINUserWindow.caller$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 93bS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.p94$.moderates] -= [$EvaluationADMINUserWindow.c94$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 94 ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c94S$.moderators] -= [$EvaluationADMINUserWindow.p94$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 94S ']
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e95c$.categories] += [$EvaluationADMINUserWindow.c95$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c95$.events] += [$EvaluationADMINUserWindow.e95cS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e95d$.categories] += [$EvaluationADMINUserWindow.c95$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c95$.events] += [$EvaluationADMINUserWindow.e95dS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e95e$.categories] += [$EvaluationADMINUserWindow.c95$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c95$.events] += [$EvaluationADMINUserWindow.e95eS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e95f$.categories] += [$EvaluationADMINUserWindow.c95$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c95$.events] += [$EvaluationADMINUserWindow.e95fS$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e95gA$.categories] += [$EvaluationADMINUserWindow.c95$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c95$.events] += [$EvaluationADMINUserWindow.e95gAS$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95gS ']
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e95j$.categories] += [$EvaluationADMINUserWindow.c95j$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95j ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c95j$.events] += [$EvaluationADMINUserWindow.e95jS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 95jS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e96c$.categories] -= [$EvaluationADMINUserWindow.c96$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96c ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c96$.events] -= [$EvaluationADMINUserWindow.e96cS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96cS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e96d$.categories] -= [$EvaluationADMINUserWindow.c96$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96d ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c96$.events] -= [$EvaluationADMINUserWindow.e96dS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96dS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e96e$.categories] -= [$EvaluationADMINUserWindow.c96$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96e ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c96$.events] -= [$EvaluationADMINUserWindow.e96eS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96eS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e96f$.categories] -= [$EvaluationADMINUserWindow.c96$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96f ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c96$.events] -= [$EvaluationADMINUserWindow.e96fS$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96fS ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e96gA$.categories] -= [$EvaluationADMINUserWindow.c96$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96g ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c96$.events] -= [$EvaluationADMINUserWindow.e96gAS$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96gS ']
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.e96j$.categories] -= [$EvaluationADMINUserWindow.c96j$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96j ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c96j$.events] -= [$EvaluationADMINUserWindow.e96jS$]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 96jS ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN104 := new Category
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 97 ']
+            }
+            
+            
+            try {
+                delete [$EvaluationADMINUserWindow.c98$]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 98 ']
+            }
+            
+            
+            
+            try {
+                varADMIN106 := [$EvaluationADMINUserWindow.c99i$.name]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 99i ']
+            }
+            
+            
+            try {
+                varADMIN107 := [$EvaluationADMINUserWindow.c99j$.name]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 99j ']
+            }
+            
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c100i$.name] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 100i ']
+            }
+            
+            
+            try {
+                [$EvaluationADMINUserWindow.c100j$.name] := ['']
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 100j ']
+            }
+            
+            
+            
+            try {
+                varADMIN109 := [$EvaluationADMINUserWindow.c101i$.subscribers]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 101i ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varADMIN110 := [$EvaluationADMINUserWindow.c101j$.subscribers]
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 101j ']
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varADMIN112 := [$EvaluationADMINUserWindow.c102i$.moderators]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 102i ']
+            }
+            
+            
+            try {
+                varADMIN113 := [$EvaluationADMINUserWindow.c102j$.moderators]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 102j ']
+            }
+            
+            
+            
+            try {
+                varADMIN115 := [$EvaluationADMINUserWindow.c103i$.events]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 103i ']
+            }
+            
+            
+            try {
+                varADMIN116 := [$EvaluationADMINUserWindow.c103j$.events]
+                EvaluationADMINUserWindow.passed := [$EvaluationADMINUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationADMINUserWindow.failedTestCases := [$EvaluationADMINUserWindow.failedTestCases$ + ' 103j ']
+            }
+            
+
+        reevaluate Passed_L.text
+        reevaluate Failed_L.text  
+        
+        }
+    }
+            
+    Button Back_B {
+        String text := ['Back to main evaluation window']
+        event onClick {
+            open EvaluationWindow(role:[Role::SYSTEM])
+        }
+    }
+}

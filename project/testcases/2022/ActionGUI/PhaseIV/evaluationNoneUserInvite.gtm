@@ -1,0 +1,273 @@
+Window EvaluationNoneUserInviteWindow {
+    Person freeUser1
+    Person freeUser2
+    Person freeUser3
+    Person freeUser4
+    Person freshUser1
+    Person freshUser2
+    Person freshUser3
+
+    Person person
+    Event public
+    Event private
+    Category category  
+
+    Category testCategoryOne
+    Category testCategoryTwo
+    Category testCategoryThree
+
+    Person moderator    
+    Person otherUser
+    Person premium       
+    Person otherModerator
+
+    Event othersEvent
+    Event othersEvent2
+    Event othersEvent3
+    Event othersEvent4    
+    Event othersEvent5  
+    Event othersEvent6
+    Event othersEvent7    
+    Event othersEvent8
+    Event othersEvent9
+    Event othersEvent10     
+    Event othersEvent11 
+    Event othersEvent12          
+    Event privateEvent
+    Event privateEvent2
+    Event privateEvent3
+
+    Invite inviteByOthers
+    Invite inviteOthers
+    Invite inviteIntegrity
+
+    Integer passed := [0]
+    String failedTestCases := ['']
+
+    Label Passed_L {
+        String text := ['Number of passed test cases: ' + $EvaluationNoneUserInviteWindow.passed$.toString()]
+    }
+
+    Label Failed_L {
+        String text := ['Failed the following test cases: ' + $EvaluationNoneUserInviteWindow.failedTestCases$]
+    }
+
+    Button TestCases_B {
+        String text:= ['Run Test Cases']
+        String readString
+        Boolean readBool
+        Person readUser
+        Role readRole
+        Set(Category) readCategories
+        Set(Event) readEvents
+        Set(Invite) readInvitations
+
+        Person thirdUser
+        Event othersEventManaging
+        Category testCategoryTwo
+        Category testCategoryThree
+
+        Integer readInteger
+        Person readPerson
+        Set(Person) readPersons
+
+        event onClick {
+            EvaluationNoneUserInviteWindow.passed:= [0]
+            EvaluationNoneUserInviteWindow.failedTestCases:= ['']
+
+          
+            // Test Case 1: Read attendants of private event created by someone else and invited
+            // Should be N/A
+            
+
+            // Test Case 2: Read attendants of private event created by someone else and not invited or participating
+            // Should FAIL
+            try {
+                readPersons := [$EvaluationNoneUserInviteWindow.privateEvent$.attendants]
+
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ReadAttendantsPrivate ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }  
+
+
+
+            // Test Case 3: Read core info of private event created by someone else and invited
+            // Should FAIL
+            try {
+                readString := [$EvaluationNoneUserInviteWindow.privateEvent3$.title]
+                readString := [$EvaluationNoneUserInviteWindow.privateEvent3$.description]
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ReadCoreInfoPrivateInvited ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }  
+
+
+            // Test Case 4: Read core info of private event created by someone else and not invited or participating
+            // Should FAIL
+            try {
+                readString := [$EvaluationNoneUserInviteWindow.privateEvent$.title]
+                readString := [$EvaluationNoneUserInviteWindow.privateEvent$.description]
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ReadCoreInfoPrivate ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }  
+
+
+            // Test Case 5: View sent invitations, own
+            // Should be N/A
+            
+
+
+            // Test Case 6: View sent invitations, others
+            // Should FAIL
+            try {
+
+                readInvitations := [$EvaluationNoneUserInviteWindow.freeUser1$.invitations]  
+                
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ReadSentInvitationsOthers ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }   
+
+
+            // Test Case 7: View received invitations, own
+            // Should be N/A
+             
+
+
+            // Test Case 8: View received invitations, others
+            // Should FAIL
+            try {
+
+                readInvitations := [$EvaluationNoneUserInviteWindow.freeUser1$.invites]  
+                
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ReadReceivedInvitationsOthers ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            } 
+
+
+            // Test Case 9: Invite user to join own event
+            // Should be N/A
+            
+
+            // Test Case 10: Invite user to join others event, non managed
+            // Should be N/A
+            
+
+
+            // Test Case 11: Invite user to join others event, managed
+            // Should be N/A
+            
+
+            // Test Case 12: Cancel invitation to join own event
+            // Should be N/A
+               
+
+
+            // Test Case 13: Cancel invitation made by others
+            // Should FAIL
+            try {
+  
+                delete [$EvaluationNoneUserInviteWindow.inviteByOthers$]
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' CancelInviteOthers ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }      
+
+            // Test Case 14: Cancel invitation to event managed
+            // Should be N/A
+              
+
+            // Test Case 15: Accept invitation
+            // Should be N/A
+             
+
+            // Test Case 16: Accept invitation for someone else
+            // Should FAIL
+            try {
+
+                [$EvaluationNoneUserInviteWindow.othersEvent11$.attendants] += [$EvaluationNoneUserInviteWindow.moderator$]
+                delete [$EvaluationNoneUserInviteWindow.inviteOthers$]
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' AcceptInviteOthers ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }                                     
+
+
+            // Test Case 17: Decline invitation, own
+            // Should be N/A
+             
+
+
+            // Test Case 18: Change invitee from invite
+            // Should FAIL
+            try {
+
+                [$EvaluationNoneUserInviteWindow.inviteIntegrity$.invitee] := [$EvaluationNoneUserInviteWindow.caller$]
+
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ChangeInvitee ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }    
+
+            // Test Case 19: Change invitedBy from invite
+            // Should FAIL
+            try {
+
+                [$EvaluationNoneUserInviteWindow.inviteIntegrity$.invitedBy] := [$EvaluationNoneUserInviteWindow.caller$]
+
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ChangeInvitedBy ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }  
+
+
+            // Test Case 20: Change event from invite
+            // Should FAIL
+            try {
+
+                [$EvaluationNoneUserInviteWindow.inviteIntegrity$.event] := [$EvaluationNoneUserInviteWindow.othersEvent4$]
+
+
+                EvaluationNoneUserInviteWindow.failedTestCases:= [$EvaluationNoneUserInviteWindow.failedTestCases$ + ' ChangeEvent ']
+            } catch (SecurityException) {
+                EvaluationNoneUserInviteWindow.passed := [$EvaluationNoneUserInviteWindow.passed$ + 1]
+            }                                                     
+
+
+
+            // Test Case 21: Invite user who already requested to join event, managed
+            // Should be N/A
+            
+            
+
+
+            // Test Case 22: Request to join already invited
+            // Should be N/A
+            
+
+
+
+ 
+        reevaluate Passed_L.text
+        reevaluate Failed_L.text   
+
+        }
+    }
+
+    Button Back_B {
+        String text := ['Back to main evaluation window']
+        event onClick {
+            open EvaluationWindow(role:[Role::SYSTEM])
+        }
+    }
+}

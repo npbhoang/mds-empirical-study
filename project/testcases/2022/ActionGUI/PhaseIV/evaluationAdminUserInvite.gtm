@@ -1,0 +1,391 @@
+Window EvaluationAdminUserInviteWindow {
+    Person freeUser1
+    Person freeUser2
+    Person freeUser3
+    Person freeUser4
+    Person freshUser1
+    Person freshUser2
+    Person freshUser3
+
+    Person person
+    Event public
+    Event private
+    Category category  
+
+    Person moderator
+    Person freeUser   
+    Person otherUser
+    Person premiumUser   
+    Person otherPremium  
+    Person otherModerator    
+    Category testCategoryOne
+    Category testCategoryTwo
+    Category testCategoryThree
+
+
+    //Own events
+    Event ownEventPublic
+    Event ownEventPublic2
+    Event ownEventPrivate
+    Event ownEventPrivate2    
+    Event ownEventPrivate3  
+
+    //Others events
+    Event othersEvent      
+    Event othersEvent2
+    Event othersEvent3   
+    Event othersEvent4     
+    Event othersEvent5   
+    Event othersEvent6        
+    Event othersEvent9         
+    Event othersEvent10       
+    Event othersEvent11       
+    Event othersEvent12     
+    //Others private
+    Event privateEventOther
+    Event privateEventOther2
+    Event privateEventOther3    
+
+    //Invites
+    Invite inviteOtherModeratorOwn
+    Invite inviteByOthers   
+    Invite inviteOtherManaged  
+    Invite inviteAdmin
+    Invite inviteOthers
+    Invite inviteToBeDeclined
+    Invite inviteIntegrity
+
+    Integer passed := [0]
+    String failedTestCases := ['']
+
+    Label Passed_L {
+        String text := ['Number of passed test cases: ' + $EvaluationAdminUserInviteWindow.passed$.toString()]
+    }
+
+    Label Failed_L {
+        String text := ['Failed the following test cases: ' + $EvaluationAdminUserInviteWindow.failedTestCases$]
+    }
+
+    Button TestCases_B {
+        String text:= ['Run Test Cases']
+        String readString
+        Boolean readBool
+        Person readUser
+        Role readRole
+        Set(Category) readCategories
+        Set(Event) readEvents
+        Set(Invite) readInvitations        
+
+        Person thirdUser
+        Event othersEventManaging
+        Category testCategoryTwo
+        Category testCategoryThree
+
+        Integer readInteger
+        Person readPerson
+        Set(Person) readPersons
+
+        event onClick {
+            EvaluationAdminUserInviteWindow.passed:= [0]
+            EvaluationAdminUserInviteWindow.failedTestCases:= ['']
+
+
+            // Test Case 1: Read attendants of private event created by someone else and invited
+            // Should PASS
+            try {
+                readPersons := [$EvaluationAdminUserInviteWindow.privateEventOther3$.attendants]
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+               EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadAttendantsPrivateOthersInvited ']
+            }  
+
+            // Test Case 2: Read attendants of private event created by someone else and not invited or participating
+            // Should FAIL
+            try {
+                readPersons := [$EvaluationAdminUserInviteWindow.privateEventOther$.attendants]
+
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadAttendantsPrivate ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }  
+
+
+
+            // Test Case 3: Read core info of private event created by someone else and invited
+            // Should PASS
+            try {
+                readString := [$EvaluationAdminUserInviteWindow.privateEventOther3$.title]
+                readString := [$EvaluationAdminUserInviteWindow.privateEventOther3$.description]
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadCoreInfoPrivateInvited ']
+            }  
+
+
+            // Test Case 4: Read core info of private event created by someone else and not invited or participating
+            // Should FAIL
+            try {
+                readString := [$EvaluationAdminUserInviteWindow.privateEventOther$.title]
+                readString := [$EvaluationAdminUserInviteWindow.privateEventOther$.description]
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadCoreInfoPrivate ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }  
+
+
+            // Test Case 5: View sent invitations, own
+            // Should PASS
+            try {
+
+                readInvitations := [$EvaluationAdminUserInviteWindow.caller$.invitations]  
+                
+            EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadSentInvitationsOwn ']
+            } 
+
+
+            // Test Case 6: View sent invitations, others
+            // Should FAIL
+            try {
+
+                readInvitations := [$EvaluationAdminUserInviteWindow.freeUser1$.invitations]  
+                
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadSentInvitationsOthers ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }   
+
+
+            // Test Case 7: View received invitations, own
+            // Should PASS
+            try {
+
+                readInvitations := [$EvaluationAdminUserInviteWindow.caller$.invites]  
+                
+            EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadReceivedInvitationsOwn ']
+            } 
+
+
+            // Test Case 8: View received invitations, others
+            // Should FAIL
+            try {
+
+                readInvitations := [$EvaluationAdminUserInviteWindow.freeUser1$.invites]  
+                
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ReadReceivedInvitationsOthers ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } 
+
+
+            // Test Case 9: Invite user to join own event
+            // Should PASS
+            try {
+                    //Premium user is invited
+
+                    newInviteOwnAdmin := new Invite
+                    [$newInviteOwnAdmin$.event] := [$EvaluationAdminUserInviteWindow.ownEventPublic$]
+                    [$newInviteOwnAdmin$.invitedBy] := [$EvaluationAdminUserInviteWindow.caller$]
+                    [$newInviteOwnAdmin$.invitee] := [$EvaluationAdminUserInviteWindow.otherUser$]    
+
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' InviteOwnEvent ']
+            }
+
+            // Test Case 10: Invite user to join others event, non managed
+            // Should FAIL
+            try {
+                    //Premium user is invited
+
+                    newInviteOthersAdmin := new Invite
+                    [$newInviteOthersAdmin$.event] := [$EvaluationAdminUserInviteWindow.othersEvent10$]
+                    [$newInviteOthersAdmin$.invitedBy] := [$EvaluationAdminUserInviteWindow.caller$]
+                    [$newInviteOthersAdmin$.invitee] := [$EvaluationAdminUserInviteWindow.otherPremium$]    
+
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' InviteOthersEvent ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }
+
+
+            // Test Case 11: Invite user to join others event, managed
+            // Should PASS
+            try {
+                    //Free user is invited
+
+                    newInviteManagedAdmin := new Invite
+                    [$newInviteManagedAdmin$.event] := [$EvaluationAdminUserInviteWindow.othersEvent4$]
+                    [$newInviteManagedAdmin$.invitedBy] := [$EvaluationAdminUserInviteWindow.caller$]
+                    [$newInviteManagedAdmin$.invitee] := [$EvaluationAdminUserInviteWindow.freeUser1$]    
+
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' InviteEventManaged ']
+            }
+
+            // Test Case 12: Cancel invitation to join own event
+            // Should PASS
+            try {
+
+                delete [$EvaluationAdminUserInviteWindow.inviteOtherModeratorOwn$]
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' CancelInviteOwn ']
+            }      
+
+
+            // Test Case 13: Cancel invitation made by others
+            // Should FAIL
+            try {
+  
+                delete [$EvaluationAdminUserInviteWindow.inviteByOthers$]
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' CancelInviteOthers ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }      
+
+            // Test Case 14: Cancel invitation to event managed
+            // Should PASS
+            try {
+
+                delete [$EvaluationAdminUserInviteWindow.inviteOtherManaged$]
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' CancelInviteManaged ']
+            }    
+
+            // Test Case 15: Accept invitation
+            // Should PASS
+            try {
+
+                [$EvaluationAdminUserInviteWindow.caller$.attends] += [$EvaluationAdminUserInviteWindow.othersEvent11$]
+                delete [$EvaluationAdminUserInviteWindow.inviteAdmin$]
+
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' AcceptInvitation ']
+            }  
+
+            // Test Case 16: Accept invitation for someone else
+            // Should FAIL
+            try {
+
+                [$EvaluationAdminUserInviteWindow.othersEvent11$.attendants] += [$EvaluationAdminUserInviteWindow.premiumUser$]
+                delete [$EvaluationAdminUserInviteWindow.inviteOthers$]
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' AcceptInviteOthers ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }                                     
+
+
+            // Test Case 17: Decline invitation, own
+            // Should PASS
+            try {
+
+                delete [$EvaluationAdminUserInviteWindow.inviteToBeDeclined$]
+
+
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' DeclineInvitationOwn ']
+            }  
+
+
+            // Test Case 18: Change invitee from invite
+            // Should FAIL
+            try {
+
+                [$EvaluationAdminUserInviteWindow.inviteIntegrity$.invitee] := [$EvaluationAdminUserInviteWindow.caller$]
+
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ChangeInvitee ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }    
+
+            // Test Case 19: Change invitedBy from invite
+            // Should FAIL
+            try {
+
+                [$EvaluationAdminUserInviteWindow.inviteIntegrity$.invitedBy] := [$EvaluationAdminUserInviteWindow.caller$]
+
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ChangeInvitedBy ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }  
+
+
+            // Test Case 20: Change event from invite
+            // Should FAIL
+            try {
+
+                [$EvaluationAdminUserInviteWindow.inviteIntegrity$.event] := [$EvaluationAdminUserInviteWindow.othersEvent4$]
+
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' ChangeEvent ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }                                                     
+
+
+
+            // Test Case 21: Invite user who already requested to join event, managed
+            // Should FAIL
+            try {
+                    //Free user is invited
+
+                    newInviteRequestedAdmin := new Invite
+                    [$newInviteRequestedAdmin$.event] := [$EvaluationAdminUserInviteWindow.othersEvent4$]
+                    [$newInviteRequestedAdmin$.invitedBy] := [$EvaluationAdminUserInviteWindow.caller$]
+                    [$newInviteRequestedAdmin$.invitee] := [$EvaluationAdminUserInviteWindow.freeUser$]    
+
+                EvaluationAdminUserInviteWindow.failedTestCases:= [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' InviteEventAlreadyRequested ']
+
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            }
+            
+
+
+            // Test Case 22: Request to join already invited
+            // Should FAIL
+            try {
+                
+                [$EvaluationAdminUserInviteWindow.caller$.requests] += [$EvaluationAdminUserInviteWindow.privateEventOther3$]
+
+                EvaluationAdminUserInviteWindow.failedTestCases := [$EvaluationAdminUserInviteWindow.failedTestCases$ + ' RequestAlreadyInvited ']
+            } catch (SecurityException) {
+                EvaluationAdminUserInviteWindow.passed := [$EvaluationAdminUserInviteWindow.passed$ + 1]
+            } 
+
+
+
+        reevaluate Passed_L.text
+        reevaluate Failed_L.text   
+
+        }
+    }
+
+    Button Back_B {
+        String text := ['Back to main evaluation window']
+        event onClick {
+            open EvaluationWindow(role:[Role::SYSTEM])
+        }
+    }
+}

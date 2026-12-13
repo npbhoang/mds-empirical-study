@@ -1,0 +1,2345 @@
+
+Window EvaluationAUTHUserWindow {
+    
+    
+    Person AUTH0
+    Person VISITOR0
+    Person FREEUSER0
+    Person PREMIUMUSER0
+    Person MODERATOR0
+    Person ADMIN0
+    Person p2
+    Person p3a
+    Person p4a
+    Person p5a
+    Person p6a
+    Person p7a
+    Person p8a
+    Person p9a
+    Person p10a
+    Person p11a
+    Person p12a
+    Person p13a
+    Person p14a
+    Person p17a
+    Person p18a
+    Person p19a
+    Person p20a
+    Person p21a
+    Person p22a
+    Person p23a
+    Category c23a
+    Category c23b
+    Person p24a
+    Person p25a
+    Person p26a
+    Person p27a
+    Person p28a
+    Person p29a
+    Person p30a
+    Person p57
+    Person p59
+    Person p62
+    Person p63
+    Person p64b
+    Person p65
+    Person p66
+    Person p69
+    Person p70
+    Person p71
+    Person p72
+    Person p75
+    Person p76
+    Person p77
+    Person p78
+    Person p79
+    Person p80
+    Person p81
+    Person p82
+    Person p83
+    Person p85
+    Person p87a
+    Person p88a
+    Person p89
+    Person p90
+    Person p91
+    Person p92
+    Person p94
+    Person pp
+    Category c87a
+    Category c87aS
+    Category c87b
+    Category c87bS
+    Category c88a
+    Category c88aS
+    Category c88b
+    Category c88bS
+    Category c89
+    Category c89S
+    Category c90
+    Category c90S
+    Category c91
+    Category c91S
+    Category c91b
+    Category c91bS
+    Category c92
+    Category c92S
+    Category c93b
+    Category c93bS
+    Category c94
+    Category c94S
+    Category c94f
+    Category c94fS
+    Category c95
+    Category c95h
+    Category c95j
+    Category c96
+    Category c96h
+    Category c96j
+    Category c98
+    Category c99h
+    Category c99i
+    Category c99j
+    Category c100h
+    Category c100i
+    Category c100j
+    Category c101h
+    Category c101i
+    Category c101j
+    Category c102h
+    Category c102i
+    Category c102j
+    Category c103h
+    Category c103i
+    Category c103j
+    Event e32
+    Event e33c
+    Event e33d
+    Event e33e
+    Event e33f
+    Event e33gF
+    Event e33gP
+    Event e33gM
+    Event e33gA
+    Event e34c
+    Event e34d
+    Event e34e
+    Event e34f
+    Event e34gF
+    Event e34gP
+    Event e34gM
+    Event e34gA
+    Event e35c
+    Event e35d
+    Event e35e
+    Event e35f
+    Event e35gF
+    Event e35gP
+    Event e35gM
+    Event e35gA
+    Event e36c
+    Event e36d
+    Event e36e
+    Event e36f
+    Event e36gF
+    Event e36gP
+    Event e36gM
+    Event e36gA
+    Event e37c
+    Event e37d
+    Event e37e
+    Event e37f
+    Event e37gF
+    Event e37gP
+    Event e37gM
+    Event e37gA
+    Event e38c
+    Event e38d
+    Event e38e
+    Event e38f
+    Event e38gF
+    Event e38gP
+    Event e38gM
+    Event e38gA
+    Event e39c
+    Event e39d
+    Event e39e
+    Event e39f
+    Event e39gF
+    Event e39gP
+    Event e39gM
+    Event e39gA
+    Event e40c
+    Event e40d
+    Event e40e
+    Event e40f
+    Event e40gF
+    Event e40gP
+    Event e40gM
+    Event e40gA
+    Event e41c
+    Event e41d
+    Event e41e
+    Event e41f
+    Event e41gF
+    Event e41gP
+    Event e41gM
+    Event e41gA
+    Event e42c
+    Event e42d
+    Event e42e
+    Event e42f
+    Event e42gF
+    Event e42gP
+    Event e42gM
+    Event e42gA
+    Event e43c
+    Event e43e
+    Event e43f
+    Event e43gF
+    Event e43gP
+    Event e43gM
+    Event e43gA
+    Event e44c
+    Event e44e
+    Event e44f
+    Event e44gF
+    Event e44gP
+    Event e44gM
+    Event e44gA
+    Event e45c
+    Event e45d
+    Event e45e
+    Event e45f
+    Event e45gF
+    Event e45gP
+    Event e45gM
+    Event e45gA
+    Event e46c
+    Event e46d
+    Event e46e
+    Event e46f
+    Event e46gF
+    Event e46gP
+    Event e46gM
+    Event e46gA
+    Event e47c
+    Event e47d
+    Event e47e
+    Event e47f
+    Event e47gF
+    Event e47gP
+    Event e47gM
+    Event e47gA
+    Event e48c
+    Event e48d
+    Event e48e
+    Event e48f
+    Event e48gF
+    Event e48gP
+    Event e48gM
+    Event e48gA
+    Event e49c
+    Event e49d
+    Event e49e
+    Event e49f
+    Event e49gF
+    Event e49gP
+    Event e49gM
+    Event e49gA
+    Event e50c
+    Event e50d
+    Event e50e
+    Event e50f
+    Event e50gF
+    Event e50gP
+    Event e50gM
+    Event e50gA
+    Event e51c
+    Event e51d
+    Event e51e
+    Event e51f
+    Event e51gF
+    Event e51gP
+    Event e51gM
+    Event e51gA
+    Event e52c
+    Event e52d
+    Event e52e
+    Event e52f
+    Event e52gF
+    Event e52gP
+    Event e52gM
+    Event e52gA
+    Event e53c
+    Event e53d
+    Event e53e
+    Event e53f
+    Event e53gF
+    Event e53gP
+    Event e53gM
+    Event e53gA
+    Event e54c
+    Event e54d
+    Event e54e
+    Event e54f
+    Event e54gF
+    Event e54gP
+    Event e54gM
+    Event e54gA
+    Event e55c
+    Event e55d
+    Event e55e
+    Event e55f
+    Event e55gF
+    Event e55gP
+    Event e55gM
+    Event e55gA
+    Event e56c
+    Event e56cS
+    Event e56e
+    Event e56eS
+    Event e56f
+    Event e56fS
+    Event e56gF
+    Event e56gFS
+    Event e56gP
+    Event e56gPS
+    Event e56gM
+    Event e56gMS
+    Event e56gA
+    Event e56gAS
+    Event e57c
+    Event e57cS
+    Event e57d
+    Event e57dS
+    Event e57e
+    Event e57eS
+    Event e57f
+    Event e57fS
+    Event e57gF
+    Event e57gFS
+    Event e57gP
+    Event e57gPS
+    Event e57gM
+    Event e57gMS
+    Event e57gA
+    Event e57gAS
+    Event e58c
+    Event e58cS
+    Event e58e
+    Event e58eS
+    Event e58f
+    Event e58fS
+    Event e58gF
+    Event e58gFS
+    Event e58gP
+    Event e58gPS
+    Event e58gM
+    Event e58gMS
+    Event e58gA
+    Event e58gAS
+    Event e59c
+    Event e59cS
+    Event e59d
+    Event e59dS
+    Event e59e
+    Event e59eS
+    Event e59f
+    Event e59fS
+    Event e59gF
+    Event e59gFS
+    Event e59gP
+    Event e59gPS
+    Event e59gM
+    Event e59gMS
+    Event e59gA
+    Event e59gAS
+    Event e60d
+    Event e60dS
+    Event e61d
+    Event e61dS
+    Event e62c
+    Event e62cS
+    Event e62d
+    Event e62dS
+    Event e62e
+    Event e62eS
+    Event e62f
+    Event e62fS
+    Event e62gF
+    Event e62gFS
+    Event e62gP
+    Event e62gPS
+    Event e62gM
+    Event e62gMS
+    Event e62gA
+    Event e62gAS
+    Event e63c
+    Event e63cS
+    Event e63d
+    Event e63dS
+    Event e63e
+    Event e63eS
+    Event e63f
+    Event e63fS
+    Event e63gF
+    Event e63gFS
+    Event e63gP
+    Event e63gPS
+    Event e63gM
+    Event e63gMS
+    Event e63gA
+    Event e63gAS
+    Event e64aF
+    Event e64aP
+    Event e64aM
+    Event e64aA
+    Event e64bF
+    Event e64bP
+    Event e64bM
+    Event e64bA
+    Event e65c
+    Event e65cS
+    Event e65d
+    Event e65dS
+    Event e65e
+    Event e65eS
+    Event e65f
+    Event e65fS
+    Event e65gF
+    Event e65gFS
+    Event e65gP
+    Event e65gPS
+    Event e65gM
+    Event e65gMS
+    Event e65gA
+    Event e65gAS
+    Event e66c
+    Event e66cS
+    Event e66d
+    Event e66dS
+    Event e66e
+    Event e66eS
+    Event e66f
+    Event e66fS
+    Event e66gF
+    Event e66gFS
+    Event e66gP
+    Event e66gPS
+    Event e66gM
+    Event e66gMS
+    Event e66gA
+    Event e66gAS
+    Event e67cS
+    Event e67dS
+    Event e67eS
+    Event e67fS
+    Event e67gFS
+    Event e67gPS
+    Event e67gMS
+    Event e67gAS
+    Event e68cS
+    Event e68dS
+    Event e68eS
+    Event e68fS
+    Event e68gFS
+    Event e68gPS
+    Event e68gMS
+    Event e68gAS
+    Event e69c
+    Event e69cS
+    Event e69e
+    Event e69eS
+    Event e69f
+    Event e69fS
+    Event e69gF
+    Event e69gFS
+    Event e69gP
+    Event e69gPS
+    Event e69gM
+    Event e69gMS
+    Event e69gA
+    Event e69gAS
+    Event e70c
+    Event e70cS
+    Event e70e
+    Event e70eS
+    Event e70f
+    Event e70fS
+    Event e70gF
+    Event e70gFS
+    Event e70gP
+    Event e70gPS
+    Event e70gM
+    Event e70gMS
+    Event e70gA
+    Event e70gAS
+    Event e71c
+    Event e71cS
+    Event e71b
+    Event e71bS
+    Event e71e
+    Event e71eS
+    Event e71f
+    Event e71fS
+    Event e71gF
+    Event e71gFS
+    Event e71gP
+    Event e71gPS
+    Event e71gM
+    Event e71gMS
+    Event e71gA
+    Event e71gAS
+    Event e72c
+    Event e72cS
+    Event e72b
+    Event e72bS
+    Event e72e
+    Event e72eS
+    Event e72f
+    Event e72fS
+    Event e72gF
+    Event e72gFS
+    Event e72gP
+    Event e72gPS
+    Event e72gM
+    Event e72gMS
+    Event e72gA
+    Event e72gAS
+    Event e73e
+    Event e73eS
+    Event e73f
+    Event e73fS
+    Event e73gF
+    Event e73gFS
+    Event e73gP
+    Event e73gPS
+    Event e73gM
+    Event e73gMS
+    Event e73gA
+    Event e73gAS
+    Event e74e
+    Event e74eS
+    Event e74f
+    Event e74fS
+    Event e74gF
+    Event e74gFS
+    Event e74gP
+    Event e74gPS
+    Event e74gM
+    Event e74gMS
+    Event e74gA
+    Event e74gAS
+    Event e75c
+    Event e75cS
+    Event e75e
+    Event e75eS
+    Event e75f
+    Event e75fS
+    Event e75gF
+    Event e75gFS
+    Event e75gP
+    Event e75gPS
+    Event e75gM
+    Event e75gMS
+    Event e75gA
+    Event e75gAS
+    Event e76f
+    Event e76fS
+    Event e76gF
+    Event e76gFS
+    Event e76gP
+    Event e76gPS
+    Event e76gM
+    Event e76gMS
+    Event e76gA
+    Event e76gAS
+    Event e77c
+    Event e77cS
+    Event e77e
+    Event e77eS
+    Event e77f
+    Event e77fS
+    Event e77gF
+    Event e77gFS
+    Event e77gP
+    Event e77gPS
+    Event e77gM
+    Event e77gMS
+    Event e77gA
+    Event e77gAS
+    Event e78f
+    Event e78fS
+    Event e78gF
+    Event e78gFS
+    Event e78gP
+    Event e78gPS
+    Event e78gM
+    Event e78gMS
+    Event e78gA
+    Event e78gAS
+    Event e79c
+    Event e79cS
+    Event e79e
+    Event e79eS
+    Event e79f
+    Event e79fS
+    Event e79gF
+    Event e79gFS
+    Event e79gP
+    Event e79gPS
+    Event e79gM
+    Event e79gMS
+    Event e79gA
+    Event e79gAS
+    Event e80c
+    Event e80cS
+    Event e80e
+    Event e80eS
+    Event e80f
+    Event e80fS
+    Event e80gF
+    Event e80gFS
+    Event e80gP
+    Event e80gPS
+    Event e80gM
+    Event e80gMS
+    Event e80gA
+    Event e80gAS
+    Event e81c
+    Event e81cS
+    Event e81b
+    Event e81bS
+    Event e81e
+    Event e81eS
+    Event e81f
+    Event e81fS
+    Event e81gF
+    Event e81gFS
+    Event e81gP
+    Event e81gPS
+    Event e81gM
+    Event e81gMS
+    Event e81gA
+    Event e81gAS
+    Event e82c
+    Event e82cS
+    Event e82b
+    Event e82bS
+    Event e82e
+    Event e82eS
+    Event e82f
+    Event e82fS
+    Event e82gF
+    Event e82gFS
+    Event e82gP
+    Event e82gPS
+    Event e82gM
+    Event e82gMS
+    Event e82gA
+    Event e82gAS
+    Event e83c
+    Event e83cS
+    Event e83b
+    Event e83bS
+    Event e83e
+    Event e83eS
+    Event e83f
+    Event e83fS
+    Event e83gF
+    Event e83gFS
+    Event e83gP
+    Event e83gPS
+    Event e83gM
+    Event e83gMS
+    Event e83gA
+    Event e83gAS
+    Event e84gF
+    Event e84gFS
+    Event e84gP
+    Event e84gPS
+    Event e84gM
+    Event e84gMS
+    Event e84gA
+    Event e84gAS
+    Event e85c
+    Event e85cS
+    Event e85be
+    Event e85beS
+    Event e85e
+    Event e85eS
+    Event e85f
+    Event e85fS
+    Event e85bf
+    Event e85bfS
+    Event e85gF
+    Event e85gFS
+    Event e85gP
+    Event e85gPS
+    Event e85gM
+    Event e85gMS
+    Event e85gA
+    Event e85gAS
+    Event e86gF
+    Event e86gFS
+    Event e86gP
+    Event e86gPS
+    Event e86gM
+    Event e86gMS
+    Event e86gA
+    Event e86gAS
+    Event e95c
+    Event e95cS
+    Event e95d
+    Event e95dS
+    Event e95e
+    Event e95eS
+    Event e95f
+    Event e95fS
+    Event e95gF
+    Event e95gFS
+    Event e95gP
+    Event e95gPS
+    Event e95gM
+    Event e95gMS
+    Event e95gA
+    Event e95gAS
+    Event e95h
+    Event e95hS
+    Event e95j
+    Event e95jS
+    Event e96c
+    Event e96cS
+    Event e96d
+    Event e96dS
+    Event e96e
+    Event e96eS
+    Event e96f
+    Event e96fS
+    Event e96gF
+    Event e96gFS
+    Event e96gP
+    Event e96gPS
+    Event e96gM
+    Event e96gMS
+    Event e96gA
+    Event e96gAS
+    Event e96h
+    Event e96hS
+    Event e96j
+    Event e96jS
+    Person anInvitee
+    Person anotherInvitee
+    Event anEvent
+    Event anotherEvent
+    Event notRequestedEvent
+    Event requestedEvent
+    Event attendingEvent
+    Event managingEvent
+    Event freeuserOwnedEvent
+    Event premiumuserOwnedEvent
+    Event moderatorOwnedEvent
+    Event adminOwnedEvent
+    Invite i2c
+    Invite i2d
+    Invite i2e
+    Invite i2f
+    Invite i2gF
+    Invite i2gP
+    Invite i2gM
+    Invite i2gA
+    Invite i2lF
+    Invite i2lP
+    Invite i2lM
+    Invite i2lA
+    Invite i2mF
+    Invite i2mP
+    Invite i2mM
+    Invite i2mA
+    Invite i3c
+    Invite i3d
+    Invite i3e
+    Invite i3f
+    Invite i3gF
+    Invite i3gP
+    Invite i3gM
+    Invite i3gA
+    Invite i3lF
+    Invite i3lP
+    Invite i3lM
+    Invite i3lA
+    Invite i3mF
+    Invite i3mP
+    Invite i3mM
+    Invite i3mA
+    Invite i4c
+    Invite i4d
+    Invite i4e
+    Invite i4f
+    Invite i4gF
+    Invite i4gP
+    Invite i4gM
+    Invite i4gA
+    Invite i4lF
+    Invite i4lP
+    Invite i4lM
+    Invite i4lA
+    Invite i4mF
+    Invite i4mP
+    Invite i4mM
+    Invite i4mA
+    Invite i5c
+    Invite i5d
+    Invite i5e
+    Invite i5f
+    Invite i5gF
+    Invite i5gP
+    Invite i5gM
+    Invite i5gA
+    Invite i5lF
+    Invite i5lP
+    Invite i5lM
+    Invite i5lA
+    Invite i5mF
+    Invite i5mP
+    Invite i5mM
+    Invite i5mA
+    Person pI17a
+    Person pI18a
+    Event eI19
+    Invite i19F
+    Invite i19P
+    Invite i19M
+    Invite i19A
+    Event eI20
+    Invite i20F
+    Invite i20P
+    Invite i20M
+    Invite i20A
+    Event eI7
+    Invite i7F
+    Invite i7P
+    Invite i7M
+    Invite i7A
+    Event eI7S
+    Invite i7FS
+    Invite i7PS
+    Invite i7MS
+    Invite i7AS
+    Event eI8
+    Invite i8F
+    Invite i8P
+    Invite i8M
+    Invite i8A
+    Event eI8S
+    Invite i8FS
+    Invite i8PS
+    Invite i8MS
+    Invite i8AS
+    Event eI10F
+    Event eI10P
+    Event eI10M
+    Event eI10A
+    Invite i10F
+    Invite i10P
+    Invite i10M
+    Invite i10A
+    Event eI10FS
+    Event eI10PS
+    Event eI10MS
+    Event eI10AS
+    Invite i10FS
+    Invite i10PS
+    Invite i10MS
+    Invite i10AS
+    Event eI9F
+    Event eI9P
+    Event eI9M
+    Event eI9A
+    Invite i9F
+    Invite i9P
+    Invite i9M
+    Invite i9A
+    Event eI9FS
+    Event eI9PS
+    Event eI9MS
+    Event eI9AS
+    Invite i9FS
+    Invite i9PS
+    Invite i9MS
+    Invite i9AS
+    Invite i6cF
+    Invite i6cP
+    Invite i6cM
+    Invite i6cA
+    Invite i6cFS
+    Invite i6cPS
+    Invite i6cMS
+    Invite i6cAS
+    Invite i6dF
+    Invite i6dP
+    Invite i6dM
+    Invite i6dA
+    Invite i6dFS
+    Invite i6dPS
+    Invite i6dMS
+    Invite i6dAS
+    Invite i6eF
+    Invite i6eP
+    Invite i6eM
+    Invite i6eA
+    Invite i6eFS
+    Invite i6ePS
+    Invite i6eMS
+    Invite i6eAS
+    Invite i6fF
+    Invite i6fP
+    Invite i6fM
+    Invite i6fA
+    Invite i6fFS
+    Invite i6fPS
+    Invite i6fMS
+    Invite i6fAS
+    Invite i6gF
+    Invite i6gFS
+    Invite i6gP
+    Invite i6gPS
+    Invite i6gM
+    Invite i6gMS
+    Invite i6gA
+    Invite i6gAS
+    Invite i11F
+    Invite i11P
+    Invite i11M
+    Invite i11A
+    Invite i12F
+    Invite i12P
+    Invite i12M
+    Invite i12A
+    Invite i13F
+    Invite i13P
+    Invite i13M
+    Invite i13A
+    Invite i14F
+    Invite i14P
+    Invite i14M
+    Invite i14A
+    Invite i15F
+    Invite i15P
+    Invite i15M
+    Invite i15A
+    Invite i16F
+    Invite i16P
+    Invite i16M
+    Invite i16A
+
+    Integer passed := [0]
+    String failedTestCases := ['']
+
+    Label Passed_L {
+        String text := ['Number of passed test cases: ' + $EvaluationAUTHUserWindow.passed$.toString()]
+    }
+
+    Label Failed_L {
+        String text := ['Failed the following test cases: ' + $EvaluationAUTHUserWindow.failedTestCases$]
+    }
+
+    Button TestCases_B {
+        String text:= ['Run Test Cases']
+        String varAUTH3
+        String varAUTH4
+        String varAUTH5
+        String varAUTH6
+        String varAUTH7
+        String varAUTH8
+        Role varAUTH9
+        Role varAUTH10
+        Set(Event) varAUTH11
+        Set(Event) varAUTH12
+        Set(Event) varAUTH13
+        Set(Event) varAUTH14
+        Set(Event) varAUTH15
+        Set(Event) varAUTH16
+        Set(Event) varAUTH17
+        Set(Event) varAUTH18
+        Set(Category) varAUTH19
+        Set(Category) varAUTH20
+        Set(Category) varAUTH21
+        Set(Category) varAUTH22
+        String varAUTH24
+        String varAUTH25
+        String varAUTH26
+        String varAUTH27
+        String varAUTH28
+        String varAUTH29
+        String varAUTH30
+        String varAUTH31
+        String varAUTH32
+        String varAUTH33
+        String varAUTH34
+        String varAUTH35
+        String varAUTH36
+        String varAUTH37
+        String varAUTH38
+        String varAUTH39
+        String varAUTH40
+        String varAUTH41
+        String varAUTH42
+        String varAUTH43
+        Boolean varAUTH44
+        Boolean varAUTH45
+        Boolean varAUTH46
+        Boolean varAUTH47
+        Boolean varAUTH48
+        Boolean varAUTH49
+        Boolean varAUTH50
+        Boolean varAUTH51
+        Boolean varAUTH52
+        Boolean varAUTH53
+        Person varAUTH54
+        Person varAUTH55
+        Person varAUTH56
+        Person varAUTH57
+        Person varAUTH58
+        Person varAUTH59
+        Person varAUTH60
+        Person varAUTH61
+        Person varAUTH62
+        Person varAUTH63
+        Set(Person) varAUTH64
+        Set(Person) varAUTH65
+        Set(Person) varAUTH66
+        Set(Person) varAUTH67
+        Set(Person) varAUTH68
+        Set(Person) varAUTH69
+        Set(Person) varAUTH70
+        Set(Person) varAUTH71
+        Set(Person) varAUTH72
+        Set(Person) varAUTH73
+        Set(Person) varAUTH74
+        Set(Person) varAUTH75
+        Set(Person) varAUTH76
+        Set(Person) varAUTH77
+        Set(Person) varAUTH78
+        Set(Person) varAUTH79
+        Set(Person) varAUTH80
+        Set(Person) varAUTH81
+        Set(Person) varAUTH82
+        Set(Person) varAUTH83
+        Set(Category) varAUTH84
+        Set(Category) varAUTH85
+        Set(Category) varAUTH86
+        Set(Category) varAUTH87
+        Set(Category) varAUTH88
+        Set(Category) varAUTH89
+        Set(Category) varAUTH90
+        Set(Category) varAUTH91
+        Set(Category) varAUTH92
+        Set(Category) varAUTH93
+        Set(Person) varAUTH94
+        Set(Person) varAUTH95
+        Set(Person) varAUTH96
+        Set(Person) varAUTH97
+        Set(Person) varAUTH98
+        Set(Person) varAUTH99
+        Set(Person) varAUTH100
+        Set(Person) varAUTH101
+        Set(Person) varAUTH102
+        Set(Person) varAUTH103
+        String varAUTH105
+        String varAUTH106
+        String varAUTH107
+        Set(Person) varAUTH108
+        Set(Person) varAUTH109
+        Set(Person) varAUTH110
+        Set(Person) varAUTH111
+        Set(Person) varAUTH112
+        Set(Person) varAUTH113
+        Set(Event) varAUTH114
+        Set(Event) varAUTH115
+        Set(Event) varAUTH116
+
+        event onClick {
+            EvaluationAUTHUserWindow.passed:= [0]
+            EvaluationAUTHUserWindow.failedTestCases:= ['']
+            
+            
+            try {
+                varAUTH2 := new Person
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 1 ']
+            }
+            
+            
+            try {
+                delete [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 2 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varAUTH3 := [$EvaluationAUTHUserWindow.None$.name]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 3a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH5 := [$EvaluationAUTHUserWindow.None$.username]
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 4a ']
+            }
+            
+            
+            
+            try {
+                varAUTH7 := [$EvaluationAUTHUserWindow.None$.password]
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 5a ']
+            }
+            
+            
+            
+            try {
+                varAUTH9 := [$EvaluationAUTHUserWindow.None$.role]
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 6a ']
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.name] := ['something']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 7a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.name] := ['something else']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 8a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.name] := [null]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 9a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.username] := ['something']
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 10a ']
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.username] := ['something else']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 11a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.username] := [null]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 12a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.password] := ['something']
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 13a ']
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.password] := ['something else']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 14a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::FREEUSER]
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 17a ']
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::AUTH]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 18a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::ADMIN]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 19a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::AUTH]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 20a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::PREMIUMUSER]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 21a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::ADMIN]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 22a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::FREEUSER]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 23a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.role] := [Role::VISITOR]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 24a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH11 := [$EvaluationAUTHUserWindow.None$.requests]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 25a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH13 := [$EvaluationAUTHUserWindow.None$.events]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 26a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH15 := [$EvaluationAUTHUserWindow.None$.attends]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 27a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH17 := [$EvaluationAUTHUserWindow.None$.manages]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 28a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH19 := [$EvaluationAUTHUserWindow.None$.subscriptions]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 29a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH21 := [$EvaluationAUTHUserWindow.None$.moderates]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 30a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                delete [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 32 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                varAUTH24 := [$EvaluationAUTHUserWindow.None$.title]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 33c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH29 := [$EvaluationAUTHUserWindow.None$.title]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 34c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH34 := [$EvaluationAUTHUserWindow.None$.description]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 35c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH39 := [$EvaluationAUTHUserWindow.None$.description]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 36c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH44 := [$EvaluationAUTHUserWindow.None$.private]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 37c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH49 := [$EvaluationAUTHUserWindow.None$.private]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 38c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.title] := ['']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 39c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.title] := ['']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 40c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.description] := ['']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 41c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.description] := ['']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 42c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.private] := [FALSE]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 43c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.private] := [TRUE]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 44c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.private] := [TRUE]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 45c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.private] := [TRUE]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 45d ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            try {
+                varAUTH54 := [$EvaluationAUTHUserWindow.None$.owner]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 46c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH59 := [$EvaluationAUTHUserWindow.None$.owner]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 47c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH64 := [$EvaluationAUTHUserWindow.None$.attendants]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 48c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH69 := [$EvaluationAUTHUserWindow.None$.attendants]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 49c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH74 := [$EvaluationAUTHUserWindow.None$.managedBy]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 50c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH79 := [$EvaluationAUTHUserWindow.None$.managedBy]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 51c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH84 := [$EvaluationAUTHUserWindow.None$.categories]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 52c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH89 := [$EvaluationAUTHUserWindow.None$.categories]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 53c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH94 := [$EvaluationAUTHUserWindow.None$.requesters]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 54c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH99 := [$EvaluationAUTHUserWindow.None$.requesters]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 55c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requests] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 57c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requesters] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 57cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requests] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 59c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requesters] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 59cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requests] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 62c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requesters] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 62cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requests] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 63c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.requesters] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 63cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.owner] := []
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 64b ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.events] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 65c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.owner] := []
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 65cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.events] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 66c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.owner] := []
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 66cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.owner] := [null]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 67cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.owner] := [null]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 68cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attends] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 69c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attendants] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 69cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attends] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 70c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attendants] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 70cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attends] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 71c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attendants] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 71cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attends] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 72c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attendants] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 72cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attends] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 75c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attendants] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 75cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attends] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 77c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.attendants] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 77cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.manages] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 79c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.managedBy] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 79cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.manages] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 80c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.managedBy] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 80cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.manages] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 81c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.managedBy] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 81cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.manages] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 82c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.managedBy] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 82cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.manages] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 83c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.managedBy] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 83cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.manages] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 85c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.managedBy] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 85cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.subscriptions] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 87a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.subscribers] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 87aS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.subscriptions] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 88a ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.subscribers] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 88aS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderates] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 89 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderators] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 89S ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderates] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 90 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderators] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 90S ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderates] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 91 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderators] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 91S ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderates] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 92 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderators] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 92S ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderates] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 94 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.moderators] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 94S ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.categories] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 95c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.events] += [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 95cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.categories] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 96c ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.events] -= [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 96cS ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            try {
+                varAUTH104 := new Category
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 97 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            try {
+                delete [$EvaluationAUTHUserWindow.None$]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 98 ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            try {
+                varAUTH106 := [$EvaluationAUTHUserWindow.None$.name]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 99i ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                [$EvaluationAUTHUserWindow.None$.name] := ['']
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 100i ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                varAUTH109 := [$EvaluationAUTHUserWindow.None$.subscribers]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 101i ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                varAUTH112 := [$EvaluationAUTHUserWindow.None$.moderators]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 102i ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+            
+            
+            try {
+                varAUTH115 := [$EvaluationAUTHUserWindow.None$.events]
+                EvaluationAUTHUserWindow.failedTestCases := [$EvaluationAUTHUserWindow.failedTestCases$ + ' 103i ']
+            } catch (SecurityException) {
+                EvaluationAUTHUserWindow.passed := [$EvaluationAUTHUserWindow.passed$ + 1]
+            }
+            
+            
+
+        reevaluate Passed_L.text
+        reevaluate Failed_L.text  
+        
+        }
+    }
+            
+    Button Back_B {
+        String text := ['Back to main evaluation window']
+        event onClick {
+            open EvaluationWindow(role:[Role::SYSTEM])
+        }
+    }
+}

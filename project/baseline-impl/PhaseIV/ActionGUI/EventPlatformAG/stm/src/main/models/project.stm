@@ -1,0 +1,89 @@
+role AUTH {
+  Person {
+    fullAccess
+  }
+  Event {
+    fullAccess
+  }
+  Category {
+    fullAccess
+  }
+  Invite {
+    fullAccess
+  }
+}
+
+role VISITOR {
+  Person {
+    fullAccess
+  }
+  Event {
+    fullAccess
+  }
+  Category {
+    fullAccess
+  }
+  Invite {
+    fullAccess
+  }
+}
+
+role FREEUSER {
+  Person {
+    fullAccess
+  }
+  Event {
+    fullAccess
+  }
+  Category {
+    fullAccess
+  }
+  Invite {
+    fullAccess
+  }
+}
+
+role PREMIUMUSER {
+  Person {
+    fullAccess
+  }
+  Event {
+    fullAccess
+  }
+  Category {
+    fullAccess
+  }
+  Invite {
+    fullAccess
+  }
+}
+
+role MODERATOR {
+  Person {
+    fullAccess
+  }
+  Event {
+    fullAccess
+  }
+  Category {
+    fullAccess
+  }
+  Invite {
+    fullAccess
+  }
+}
+
+role ADMIN {
+  Person {
+    fullAccess
+  }
+  Event {
+    fullAccess
+  }
+  Category {
+    fullAccess
+  }
+  Invite {
+    fullAccess
+  }
+}
